@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-12T20:08:23.140Z",
   "items": [
     {
       "id": "BG1U-MdVXLk",
@@ -27256,8 +27256,8 @@
       "languages": [
         "en"
       ],
-      "isAi": false,
-      "variant": "female_vtuber",
+      "isAi": true,
+      "variant": "ai_vtuber",
       "title": "【Subnautica: BZ】DEEPER.... DEEPER!!!!!! Feat. @Aimee_exe  @MinoMieko ​",
       "description": null,
       "thumbnail": "https://i.ytimg.com/vi/BwkrvZt3h6w/hq720.jpg",

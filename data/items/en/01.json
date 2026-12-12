@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-12T20:08:23.140Z",
   "items": [
     {
       "id": "SgG2x9CvMcg",
@@ -44592,8 +44592,8 @@
       "languages": [
         "en"
       ],
-      "isAi": false,
-      "variant": "female_vtuber",
+      "isAi": true,
+      "variant": "ai_vtuber",
       "title": "【Subnautica: BZ】LASER TIMEUUU~! Feat. @Aimee_exe  @MinoMieko ​",
       "description": null,
       "thumbnail": "https://i.ytimg.com/vi/o51LsXU0IH0/hq720.jpg",
@@ -46188,8 +46188,8 @@
       "languages": [
         "en"
       ],
-      "isAi": false,
-      "variant": "female_vtuber",
+      "isAi": true,
+      "variant": "ai_vtuber",
       "title": "【STS 2】Why don't I have Necrobinder at Ascension 2 yet!?",
       "description": null,
       "thumbnail": "https://i.ytimg.com/vi/t2i9Q8r49mw/hq720.jpg",

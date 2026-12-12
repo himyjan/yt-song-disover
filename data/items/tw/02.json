@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:23:56.383Z",
+  "generatedAt": "2026-12-12T20:08:23.140Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -7691,10 +7691,10 @@
       "tags": [],
       "viewCount": null,
       "likeCount": null,
-      "concurrentViewers": 7,
+      "concurrentViewers": 4,
       "source": "api",
       "addedAt": "2026-12-11T21:23:56.383Z",
-      "updatedAt": "2026-12-11T21:23:56.383Z",
+      "updatedAt": "2026-12-12T20:08:23.140Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7742,6 +7742,100 @@
       "source": "api",
       "addedAt": "2026-11-30T16:22:04.094Z",
       "updatedAt": "2026-11-30T16:22:04.094Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316910534643",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-BEqmEu9tMo2EfWyuiD6zA",
+      "channelName": "赤羽亞矢 Akahane Aya Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "♦ 2026.12.12 ♦ 先開台就知道要做什麼了!｜ @ayaakahane ｜!軟性加班 !周邊【赤羽亞矢】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-BEqmEu9tMo2EfWyuiD6zA",
+          "name": "赤羽亞矢 Akahane Aya Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 281,
+      "source": "api",
+      "addedAt": "2026-12-12T20:08:23.140Z",
+      "updatedAt": "2026-12-12T20:08:23.140Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316911970035",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-E6h4j34boc7i0DF0yEuwg",
+      "channelName": "hanabii77 Ch. 🌸哈娜比77",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【哈娜比】先飛昇demo再繼續GTA6主線｜1213",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-E6h4j34boc7i0DF0yEuwg",
+          "name": "hanabii77 Ch. 🌸哈娜比77",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 91,
+      "source": "api",
+      "addedAt": "2026-12-12T20:08:23.140Z",
+      "updatedAt": "2026-12-12T20:08:23.140Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:23:56.383Z",
+  "generatedAt": "2026-12-12T20:08:23.140Z",
   "regions": [
     {
       "code": "jp",
@@ -72,7 +72,7 @@
         "0e",
         "0f"
       ],
-      "items": 2791
+      "items": 2795
     },
     {
       "code": "hk",
@@ -244,8 +244,8 @@
     }
   ],
   "counts": {
-    "total": 43558,
-    "live": 1957,
+    "total": 43562,
+    "live": 1961,
     "upcoming": 977
   },
   "liveParts": [

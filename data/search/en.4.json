@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:38.731Z",
+  "generatedAt": "2026-12-12T20:16:13.341Z",
   "region": "en",
   "count": 11340,
   "tokens": [
@@ -231537,8 +231537,8 @@
       "d": null,
       "ac": 0,
       "gd": "female",
-      "ai": 0,
-      "vr": "female_vtuber"
+      "ai": 1,
+      "vr": "ai_vtuber"
     },
     {
       "k": "i",
@@ -378997,8 +378997,8 @@
       "d": -166118,
       "ac": 0,
       "gd": "female",
-      "ai": 0,
-      "vr": "female_vtuber"
+      "ai": 1,
+      "vr": "ai_vtuber"
     },
     {
       "k": "i",
@@ -388437,8 +388437,8 @@
       "d": -28858118,
       "ac": 0,
       "gd": "female",
-      "ai": 0,
-      "vr": "female_vtuber"
+      "ai": 1,
+      "vr": "ai_vtuber"
     },
     {
       "k": "i",
@@ -408257,8 +408257,8 @@
       "d": null,
       "ac": 0,
       "gd": "female",
-      "ai": 0,
-      "vr": "female_vtuber"
+      "ai": 1,
+      "vr": "ai_vtuber"
     },
     {
       "k": "i",
@@ -430317,8 +430317,8 @@
       "d": -375,
       "ac": 0,
       "gd": "female",
-      "ai": 0,
-      "vr": "female_vtuber"
+      "ai": 1,
+      "vr": "ai_vtuber"
     },
     {
       "k": "i",
