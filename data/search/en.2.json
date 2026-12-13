@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:39.050Z",
+  "generatedAt": "2026-12-13T13:39:02.536Z",
   "region": "en",
   "count": 11344,
   "tokens": [
@@ -207,6 +207,7 @@
     "aijou",
     "aika",
     "aiki",
+    "aikiwi",
     "aila",
     "ailee",
     "ailis",
@@ -12597,6 +12598,7 @@
     "w'yli",
     "w-vtr",
     "w0lf",
+    "waaan",
     "waba",
     "wabi",
     "wabisabi",
@@ -14412,6 +14414,9 @@
       4111,
       5632,
       9841
+    ],
+    [
+      8347
     ],
     [
       8347
@@ -55481,6 +55486,9 @@
       10288
     ],
     [
+      1436
+    ],
+    [
       8362
     ],
     [
@@ -59397,6 +59405,7 @@
     9.336532397213942,
     9.336532397213942,
     8.23809638212288,
+    9.336532397213942,
     9.336532397213942,
     9.336532397213942,
     9.336532397213942,
@@ -71797,6 +71806,7 @@
     9.336532397213942,
     9.336532397213942,
     9.336532397213942,
+    9.336532397213942,
     8.643473357326567,
     9.336532397213942,
     9.336532397213942,
@@ -80725,7 +80735,7 @@
       "n": "Uki Violeta 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113224372,
+      "ts": 1797168309241,
       "cn": "Uki Violeta 【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/EOhdbdcntWg50PqiDk5wqe1c29qx3Cb7LTKYgco4EDBVFSedPSzfULwlB7uxrgXMK8g7xFumnQ=s900-c-k-c0x00ffffff-no-rj",
       "sb": null
@@ -83368,7 +83378,7 @@
       "ts": 1793153951692,
       "cn": "Aoife Aisling",
       "th": "https://yt3.googleusercontent.com/Qp-Gr16NMh5FCrLBxlT7FblVF0Tj0eNtC3vfSYc97yges6j1lqOgCL4KqFmHx-ChSPzeHnSJ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 223
+      "sb": 229
     },
     {
       "k": "c",
@@ -87933,7 +87943,7 @@
       "ts": 1793164519334,
       "cn": "Kylanz Ch. 【 KLZ 】",
       "th": "https://yt3.googleusercontent.com/dnw1zbObNHh5pCMvbbhfDeTZ5hyxsiuU5UO6XUtu0rX3-ZmrFhY6CS5xOK40_lGylwRFaefa=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 3020
+      "sb": 3010
     },
     {
       "k": "c",
@@ -88774,11 +88784,11 @@
     {
       "k": "c",
       "id": "UCR0IS6MV-as7T4C2e1Q0EgQ",
-      "n": "Chan Hyuk ASMR",
+      "n": "Chan Waaan ASMR",
       "g": "virtual",
       "r": "en",
       "ts": 1793119368938,
-      "cn": "Chan Hyuk ASMR",
+      "cn": "Chan Waaan ASMR",
       "th": "https://yt3.googleusercontent.com/aBq02YXWOfbegs7vk7laiE_pbfd9PmnfZDKk_gT4OIeX2xBGPfNjicubaml7Iz94T6wG0MiKHKw=s900-c-k-c0x00ffffff-no-rj",
       "sb": 7020
     },
@@ -94401,7 +94411,7 @@
       "ts": 1793162563240,
       "cn": "IantheSilverRoseVT VOD and Clip Channel",
       "th": "https://yt3.googleusercontent.com/P05z8xuVFBagrRV1pXDT-hmwcmT1jArGbYQB1Q4MiHHoK0qFWdYxN4prKya82SKtNcMpqyJZlw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 173
+      "sb": 174
     },
     {
       "k": "c",
@@ -94621,7 +94631,7 @@
       "ts": 1793754573384,
       "cn": "NICHA Ch. 【SSR】",
       "th": "https://yt3.googleusercontent.com/jbNQGBB65c1NLbokz6-8KMjXZtxKnjKmmkBd56bg5_4c9zGOWlZ4BK3LrtfaTsMHLws-QMCo=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 6700
+      "sb": 6710
     },
     {
       "k": "c",
@@ -96389,7 +96399,7 @@
       "n": "LBG",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113232587,
+      "ts": 1797168309197,
       "cn": "LBG",
       "th": null,
       "sb": null
@@ -96400,7 +96410,7 @@
       "n": "Fey",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113231963,
+      "ts": 1797168295268,
       "cn": "Fey",
       "th": "https://i1.hdslb.com/bfs/face/e8bf0fc8bd53c99f50169b8dbfb4f331723b3474.jpg",
       "sb": 1552
@@ -99395,7 +99405,7 @@
       "ts": 1793178579393,
       "cn": "Sedric Alfiere【IZIGENIA】",
       "th": "https://yt3.googleusercontent.com/p6KCIxZkuZ8FcaRSw-ys1N0jJWdVDSDp-1MZlV4amXHvq_4DNJOddJnHa3eQEC85qIyTCezDVw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 10700
+      "sb": 10800
     },
     {
       "k": "c",
@@ -100976,7 +100986,7 @@
       "n": "IRyS Ch. hololive",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113166198,
+      "ts": 1797168262281,
       "cn": "IRyS Ch. hololive",
       "th": "https://yt3.googleusercontent.com/zztv3u0fMtIbGu5nLjKPTwR_8-U0nSq80kmWW0xBpc42tA6dFHlDb_TG3VjSPLNFBuAIZtaFrw=s900-c-k-c0x00ffffff-no-rj",
       "sb": 1150000
@@ -101141,7 +101151,7 @@
       "n": "NACHOCO Channel",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113214124,
+      "ts": 1797168318724,
       "cn": "NACHOCO Channel",
       "th": "https://i2.hdslb.com/bfs/face/8061242fc14eb5a40df99e6150cd6d5cb736645e.jpg",
       "sb": 7524
@@ -101210,7 +101220,7 @@
       "ts": 1793127745647,
       "cn": "Chrisy",
       "th": "https://yt3.googleusercontent.com/epGj3h1GyTOekxqqgL2nKAlx2bqrO2HzHMsxMMFZb1qjm4YYbtSwBz1Q-Ms-z2j7MjOPL1IF9g=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 2440
+      "sb": 2450
     },
     {
       "k": "c",
@@ -105368,7 +105378,7 @@
       "ts": 1793115172942,
       "cn": "Harima Tem / ハリマ テン",
       "th": "https://yt3.googleusercontent.com/8JA9Tsj1rFG1GNGP9jA9K2OT2dKs1GWV2sM3b9_3AvyVyJETZHenHawiZLL_d9Po-dnd5SyT=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 6190
+      "sb": 6200
     },
     {
       "k": "c",
@@ -106897,7 +106907,7 @@
       "ts": 1793156106700,
       "cn": "Dee Dixologii",
       "th": "https://yt3.googleusercontent.com/YS3dLYCixGsvqaxWpBY3T2R2NCIGljlq4qaz8bu4bl-nRzqxzT8uU0vAgfWcLD3vYAMTGTID2w=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 22800
+      "sb": 22900
     },
     {
       "k": "c",
@@ -107752,9 +107762,9 @@
       "n": "Takanashi Kiara Ch. hololive",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113258840,
+      "ts": 1797168309713,
       "cn": "Takanashi Kiara Ch. hololive",
-      "th": "https://yt3.googleusercontent.com/vnzn_RiKneABPPnp1-0SO4IAZQRXqVsL5RNDQYGR9GhT-Flm47vM4UJeyGfn4U_gteKqJMBwNA=s900-c-k-c0x00ffffff-no-rj",
+      "th": "https://i0.hdslb.com/bfs/face/638394be7db50704261daf6531e1ad3d6042d27a.jpg",
       "sb": 1660000
     },
     {
@@ -117795,7 +117805,7 @@
       "n": "Finana Ryugu 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113258840,
+      "ts": 1797168309713,
       "cn": "Finana Ryugu 【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/xXO6UqEUCfXxrY16021Fjy6SQxv8GnPTOR_JilIwHE21yunBzMbmp4MEJEps4GOEMKZ6TvBI=s900-c-k-c0x00ffffff-no-rj",
       "sb": 474000
@@ -118766,7 +118776,7 @@
       "ts": 1793120185392,
       "cn": "DiabolosPrime ch",
       "th": "https://yt3.googleusercontent.com/pKxLnBN8avbdUuUPOpIvLug0RV2TOiHnrR2mL-8iop1j8aFuziRonGdeBH6oxS1UbwwfwYzCDw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 463
+      "sb": 466
     },
     {
       "k": "c",
@@ -119459,7 +119469,7 @@
       "ts": 1793179872779,
       "cn": "Sissyphus",
       "th": "https://yt3.googleusercontent.com/wOS-egWNvRdAp7WMe-UTOc8-Z0dvqMrfSmtMhL6QyMmNVW1YhpokZbHByZYz7YFXy8HFhQ2FppI=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4670
+      "sb": 4680
     },
     {
       "k": "c",
@@ -121263,7 +121273,7 @@
       "ts": 1793161102008,
       "cn": "Faustina Project",
       "th": "https://yt3.googleusercontent.com/UFvDGhoRSXTaXp40eoozGxqDktYjTqMrsLin8WibzQP6aiNTkPDgcgsmCviE0onMWZhqr8FtYQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 474
+      "sb": 473
     },
     {
       "k": "c",
@@ -123485,7 +123495,7 @@
       "ts": 1793754594026,
       "cn": "Aventurine Ch",
       "th": "https://yt3.googleusercontent.com/3tP6Dci2DWehnwK3rIlJuIf3_3ACYvZWGmFM87iX2CmijKRJDqM07sc9KfWrYivKWIIVlWZ_8Xc=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 1690
+      "sb": 1680
     },
     {
       "k": "c",
@@ -132428,7 +132438,7 @@
       "ts": 1793204790391,
       "cn": "VTuber Clip",
       "th": "https://yt3.googleusercontent.com/PlQ2Hwl7vrutfV0YqFECfp7gsm69VYoxNZrn-CgjiTIoVHxzd4lAH2eFnJppg9CceM6Xc8xc=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 427
+      "sb": 426
     },
     {
       "k": "c",
@@ -133088,7 +133098,7 @@
       "ts": 1793202646978,
       "cn": "Oriane | AcastledProject",
       "th": "https://yt3.googleusercontent.com/D0eX0J1eokjPtdmKkYftp3fMjI_S6A2NfarJs8nCfh0mhqG37V3jqUuFPQIH-RjT1Cr5TAJSDg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 721
+      "sb": 720
     },
     {
       "k": "c",
@@ -133349,10 +133359,10 @@
       "n": "Fulgur Ovid 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113231963,
+      "ts": 1797168295268,
       "cn": "Fulgur Ovid 【NIJISANJI EN】",
       "th": "https://i0.hdslb.com/bfs/face/9b6cc670eb4b6ecceb480a7934962af07c7badee.webp",
-      "sb": 454000
+      "sb": 258808
     },
     {
       "k": "c",
@@ -134815,7 +134825,7 @@
       "ts": 1793154710151,
       "cn": "Rhys",
       "th": "https://yt3.googleusercontent.com/xscpI5hVPycxBX_hoHA3spozKgUY74_e9ck_CKM2vQPQEkxpxfCZvHoAqZpPdRf6KtxGi-bHcw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 704
+      "sb": 703
     },
     {
       "k": "c",
@@ -140018,7 +140028,7 @@
       "ts": 1793165211690,
       "cn": "LUCKY♡LOVESHOT Ch.",
       "th": "https://yt3.googleusercontent.com/0wQNhvtNKMyax3YkZpU07Z2w-iIlgIFC_VJDCxAwhqS9YOydHb5nU_pVkqGfp9xeDkzlXwjm=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4830
+      "sb": 4850
     },
     {
       "k": "c",
@@ -141566,7 +141576,7 @@
       "n": "Aster Arcadia 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113205698,
+      "ts": 1797168301420,
       "cn": "Aster Arcadia 【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/Cn3yTxP-Q6Fx6FX-1B5S1zljPiewlVzOeC4UoDV_I2AFTD6yI883az0YKSIUmuwbBuYJ42xJkFw=s900-c-k-c0x00ffffff-no-rj",
       "sb": 279000
@@ -144151,10 +144161,10 @@
       "n": "Dadi | Debut 4200",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113253589,
+      "ts": 1797168292533,
       "cn": "Dadi | Debut 4200",
       "th": "https://yt3.googleusercontent.com/2sAxZj5IAU1_ig8wLmTB4S-TKqJ5atc0-tQ6x8RNyHO6gyio4peZSuS71FvSxQVKb9UJ6VvwRw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 206
+      "sb": null
     },
     {
       "k": "c",
@@ -147531,7 +147541,7 @@
       "ts": 1793155671956,
       "cn": "Corbelle",
       "th": "https://yt3.googleusercontent.com/ZyJXIi6YANxXIRaxkj1nQN7GOC4_X6cSUNdyGYOByX9j__CMnAT8FVVHfmJ3sUzE2jvetsiZTQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 443
+      "sb": 444
     },
     {
       "k": "c",
@@ -149871,7 +149881,7 @@
       "n": "诗织诺薇拉",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113258840,
+      "ts": 1797168309713,
       "cn": "诗织诺薇拉",
       "th": null,
       "sb": null
@@ -151799,7 +151809,7 @@
       "ts": 1793754568186,
       "cn": "BRRWYN Ch. / QURSE",
       "th": "https://yt3.googleusercontent.com/E-UHP6RaqPLXMBap3niJzVFAjUXt4Alln9HKbbD6Yp8SWDQrMnzEH0tQRk41_Cp8CgeUElJ5=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4460
+      "sb": 4470
     },
     {
       "k": "c",
@@ -153295,7 +153305,7 @@
       "ts": 1793178964386,
       "cn": "Shamely",
       "th": "https://yt3.googleusercontent.com/-axM8dvOn-GeGz-qaaRRwfpiYzbdxIdqGDEfoJDErIuzS0lCluNuFLtxEvjGGTluBUj6tODF=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 1400
+      "sb": 1390
     },
     {
       "k": "c",
@@ -154857,7 +154867,7 @@
       "ts": 1793130531929,
       "cn": "SleepyDoom",
       "th": "https://yt3.googleusercontent.com/C68dJ6ZcEKBPZfbbrnoNrsp5-RZfZSZb7c_7eShSZ7cxK5xkOpVFEHxUHBPeZHz9ey4U73xRhQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 187
+      "sb": 186
     },
     {
       "k": "c",
@@ -155352,7 +155362,7 @@
       "ts": 1793123244106,
       "cn": "Lazyfoxgirl1",
       "th": "https://yt3.googleusercontent.com/JwgUx3-cVBSXxGMbUluSgiAawS7m0FoJPbzkSlMk5YlK-LCxKUn84tPbppyFRaezgVPOLjH1tg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 963
+      "sb": 992
     },
     {
       "k": "c",
@@ -155385,7 +155395,7 @@
       "ts": 1793131142186,
       "cn": "tarosin666",
       "th": "https://yt3.googleusercontent.com/hqP7xHS6Gcl344yz5hzig_nVG6AtH86GDxYTULSAan1Vrquagt4sJG5mnD57Yb5Mt3SJA0iTpw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 45
+      "sb": 49
     },
     {
       "k": "c",
@@ -155517,7 +155527,7 @@
       "ts": 1793124768244,
       "cn": "MissEviler",
       "th": "https://yt3.googleusercontent.com/6-1SGAcIu7Y_kPRT7ntuZ86SptduhL1Xl-Tvado6nGOXumbGRy8OgZK4-OFuJWRG6Z87aUs1uw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 811
+      "sb": 810
     },
     {
       "k": "c",
@@ -155572,7 +155582,7 @@
       "ts": 1793719353761,
       "cn": "Ark Hollow",
       "th": "https://yt3.googleusercontent.com/ytc/AIdro_m1Wn6SkQH_ah2EmyqVJW03c3ble32D6YXPnvmr9-OeOgA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 107
+      "sb": 105
     },
     {
       "k": "c",
@@ -155704,7 +155714,7 @@
       "ts": 1793182142063,
       "cn": "TheGAMERK1NG03",
       "th": "https://yt3.googleusercontent.com/KrsriE8ByhtgXfeSxcO8crvfVE63UxNG6TZzImoeRGaL_tfaJxjEf5ez6hnmj2vtN4VkysP10a4=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 1770
+      "sb": 1790
     },
     {
       "k": "c",
@@ -155748,7 +155758,7 @@
       "ts": 1793123708992,
       "cn": "MagikASMR",
       "th": "https://yt3.googleusercontent.com/Wwejk8riqELiZrrxSkhgG3BV7FKvAkre6C1c-gcnlAxVYZwULSATWXdji3FFBn7-XOiFpqFaJA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 20300
+      "sb": 20400
     },
     {
       "k": "c",
@@ -155781,7 +155791,7 @@
       "ts": 1793164830039,
       "cn": "Lethe Bonapuchi Ch. レッテボナプチ",
       "th": "https://yt3.googleusercontent.com/D8_gvvRkoT1B9otDUbjfm_eiziuGGcYk4whfvSWjMA8pbbsG3U4v301h4rJf4m-mbqmEz8WlrQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 11500
+      "sb": 11400
     },
     {
       "k": "c",
@@ -155957,7 +155967,7 @@
       "ts": 1793183958304,
       "cn": "Xen Ch.",
       "th": "https://yt3.googleusercontent.com/yeAXmBkDcI8-1DMOos7ZBFwXZ2F2xsOQDrtVX0yTyd3Agz8rb0XKB72vbx0jBwKiPC_Px28w=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 415
+      "sb": 416
     },
     {
       "k": "c",
@@ -156001,7 +156011,7 @@
       "ts": 1793119529895,
       "cn": "ChuyaHaga",
       "th": "https://yt3.googleusercontent.com/yChcSNow4O7tqUwXjRL2U41K9BxaGFO2pxCAk-4CG3rBWeiJin_-2qfPJCsB2JIQu24-B7tNdg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 242
+      "sb": 241
     },
     {
       "k": "c",
@@ -156111,7 +156121,7 @@
       "ts": 1793154419247,
       "cn": "Awienne",
       "th": "https://yt3.googleusercontent.com/K2Vy6ct6wd_G4rwqff8oPofww08iq6kHaM4mIp3mNtJf9S_gSRGGtfC1BB6A-uUqfu65DBUaCg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 7190
+      "sb": 7170
     },
     {
       "k": "c",
@@ -157475,7 +157485,7 @@
       "ts": 1793115256334,
       "cn": "Nola Aimé [DIMENSTAR]",
       "th": "https://yt3.googleusercontent.com/Q9Ak0-6jQF5f8IU5hheDFlTEi71hSN3BW883F28_93LhtKjCYotVYzojLx5_EjL7oXHHFdUD=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 2330
+      "sb": 2320
     },
     {
       "k": "c",
@@ -159356,7 +159366,7 @@
       "ts": 1793160383129,
       "cn": "Domi Woof",
       "th": "https://yt3.googleusercontent.com/k-3q7-IepJnL9PGlO6Sckt9HRY6vkLwwjUzQURGx98vNOqwIDWER0pdY4Ys7rdmiTrXKRYah5TI=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 226
+      "sb": 227
     },
     {
       "k": "c",
@@ -159829,7 +159839,7 @@
       "ts": 1793120954762,
       "cn": "Phlox Nesspalier 🪫📺",
       "th": "https://yt3.googleusercontent.com/C3Wj4nAWugYXXzMSQnZb3PuIgSvdyn1p5AKzcKTxl44YbccrDOkdHsuwJ8770_NhVTN6Kmydwg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 10200
+      "sb": 10500
     },
     {
       "k": "c",
@@ -160203,7 +160213,7 @@
       "ts": 1793155479608,
       "cn": "Chubbabubs",
       "th": "https://yt3.googleusercontent.com/wqGG_7FHFs1DlDyxnNj2M_gtprWqO0kKzjV6pmFi50JXEcTajxYTVs7tyzaJoZB_WiaizdTWaw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4840
+      "sb": 4880
     },
     {
       "k": "c",
@@ -160379,7 +160389,7 @@
       "ts": 1793754602922,
       "cn": "จู้จีนจุกจิก | Regene【RE:S】",
       "th": "https://yt3.googleusercontent.com/WotMQliuA91pd47og2LuV3qi_aZhTL1r_t_e259HBWzOUj5pWT4iKExvNcS0EOK1jUI_Pp0A=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4220
+      "sb": 4210
     },
     {
       "k": "c",
@@ -163987,7 +163997,7 @@
       "ts": 1793754590660,
       "cn": "Vulgtmnahog",
       "th": "https://yt3.googleusercontent.com/QeuOS2HLpNUo_QrkuKq2MtvTUwb5hkansvHmM3Tc3Dg5AxNzbBHgtw1s6KU9zXe5qGfmVVRD=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 351
+      "sb": 361
     },
     {
       "k": "c",
@@ -164795,11 +164805,11 @@
     {
       "k": "c",
       "id": "UCmqcMDpNbRzxbPmC3u3450A",
-      "n": "KIWI AIKI",
+      "n": "AIKIWI",
       "g": "virtual",
       "r": "en",
       "ts": 1793153424112,
-      "cn": "KIWI AIKI",
+      "cn": "AIKIWI",
       "th": "https://yt3.googleusercontent.com/ytc/AIdro_nHaxrUTHGDZDFnzHMGoDkyhf2t_6WnvfJyr6lgGVETmQ8=s900-c-k-c0x00ffffff-no-rj",
       "sb": 126
     },
@@ -165516,7 +165526,7 @@
       "ts": 1793118474797,
       "cn": "HollowNoir",
       "th": "https://yt3.googleusercontent.com/6efH6E82uu8Y47IaFXZ1uOI19Pbs91AnLuMpb4pUzXzvQR_R1k1SS0MrqvetuLu1zAim0RwUZfU=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 82
+      "sb": 83
     },
     {
       "k": "c",
@@ -165725,7 +165735,7 @@
       "ts": 1793125069198,
       "cn": "MoisTheGoatbug",
       "th": "https://yt3.googleusercontent.com/JlKt4mzpof9eth_vziqUg10q3kj4pt01G0VOpIHpMvNE37KTzg4zoxA6pXYMlD1CzPj_BAvH=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 109
+      "sb": 110
     },
     {
       "k": "c",
@@ -165791,7 +165801,7 @@
       "ts": 1793183536824,
       "cn": "Voraisha",
       "th": "https://yt3.googleusercontent.com/ZqkkA_29ha_X6hf3NK4JOnlEugvp92ok_J4RyTq4ATdpHKR0U6_-6axt1V99yiVNHr5zPsZw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 2690
+      "sb": 3010
     },
     {
       "k": "c",
@@ -166220,7 +166230,7 @@
       "ts": 1793132275604,
       "cn": "Wyatt Natus Ch. NITRE",
       "th": "https://yt3.googleusercontent.com/6SQ0oSzmagXD5sbPt2xIKejpsgkZrOJhxiYaAYFPO8OH1HFelJfHxAnmM6FPhqfOKhWLZz8C2Cw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 163
+      "sb": 172
     },
     {
       "k": "c",
@@ -166737,7 +166747,7 @@
       "ts": 1793132682752,
       "cn": "Yuji Nightstar",
       "th": "https://yt3.googleusercontent.com/yqH37rnt9fqhxFboJ4_CgtvDdQNpmghI4eKOjx091JwmTiE3zQXD0V1okHrOTpgfFAXMusJiDg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 50
+      "sb": 53
     },
     {
       "k": "c",
@@ -169176,7 +169186,7 @@
       "n": "Yugo Asuma 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113214124,
+      "ts": 1797168318724,
       "cn": "Yugo Asuma 【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/lztVvqTIhLvxiK2xLO74rLyomQGrDNbYIMuPUdwaa6V_YKAvws5bU09_qUAnVlUSEnnetbPoEg=s900-c-k-c0x00ffffff-no-rj",
       "sb": null
@@ -172039,7 +172049,7 @@
       "ts": 1793180298014,
       "cn": "Sohma Satori",
       "th": "https://yt3.googleusercontent.com/km0AcLg9DNIgJ35gUjqkPqxDubdZonOyQ0ZtYzu_TOTJheSOrauHGbirNNKv3NU0d5UV-qr3xJs=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 2230
+      "sb": 2240
     },
     {
       "k": "c",
@@ -173909,7 +173919,7 @@
       "ts": 1793132710300,
       "cn": "YukiEka",
       "th": "https://yt3.googleusercontent.com/ihTq4jBqocLEeSFT-Lw9DhsEe-CR4Pp9Z8BrEIBCr31xdPxa8QcH-8fWfhezkbhy-gqcgbiflPE=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 7140
+      "sb": 7130
     },
     {
       "k": "c",
@@ -175490,10 +175500,10 @@
       "n": "sanachanvt",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113214124,
+      "ts": 1797168318724,
       "cn": "sanachanvt",
       "th": null,
-      "sb": 8250
+      "sb": null
     },
     {
       "k": "c",
@@ -175501,10 +175511,10 @@
       "n": "adogsama",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113253589,
+      "ts": 1797168292533,
       "cn": "adogsama",
       "th": "https://i2.hdslb.com/bfs/face/9b44d4c9b5db317456cba9eb602b807c0a3c3b6b.jpg",
-      "sb": 95976
+      "sb": 95975
     },
     {
       "k": "c",
@@ -175525,7 +175535,7 @@
       "r": "en",
       "ts": 1793720761959,
       "cn": "Mars_Fortuna",
-      "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/42cf8d3f-0944-40e6-bc1b-786315cb89cf-profile_image-300x300.png",
+      "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/ea58435f-cba4-4559-9c59-a273f6eda7df-profile_image-300x300.png",
       "sb": 32623
     },
     {
@@ -175537,7 +175547,7 @@
       "ts": 1793720761959,
       "cn": "TruckChan",
       "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b83dc3f-a22c-4112-bbba-8abe635aa9ef-profile_image-300x300.png",
-      "sb": null
+      "sb": 20060
     },
     {
       "k": "c",
@@ -179241,10 +179251,10 @@
       "n": "Luca Kaneshiro【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113216558,
+      "ts": 1797168287023,
       "cn": "Luca Kaneshiro【NIJISANJI EN】",
       "th": "https://i1.hdslb.com/bfs/face/ec71fee22da406e25182b2766fd9ee1ebccd5c5e.jpg",
-      "sb": 810368
+      "sb": 810335
     },
     {
       "k": "c",
@@ -181444,7 +181454,7 @@
       "ts": 1793154248715,
       "cn": "Astatos",
       "th": "https://yt3.googleusercontent.com/P_dp0kUtL58gJ5B8GJqAMl4d7SVNYKf4k1Zvq812Hbh0H5qFuQc7AIjYRkwnH20YyuoFXp-DrQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 3950
+      "sb": 3960
     },
     {
       "k": "c",
@@ -183457,7 +183467,7 @@
       "ts": 1793161053211,
       "cn": "Fair's Fair",
       "th": "https://yt3.googleusercontent.com/ytc/AIdro_m4hUqP7CVV_NTrRG3OfaL7fSQXMa9ksp7FzyvGDJEWGA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 742
+      "sb": 741
     },
     {
       "k": "c",
@@ -185533,7 +185543,7 @@
       "n": "Shu Yamino【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113205698,
+      "ts": 1797168301420,
       "cn": "Shu Yamino【NIJISANJI EN】",
       "th": "https://i1.hdslb.com/bfs/face/92afbd6d3d06be68d31d38f9cbbb1a7e40d86f57.jpg",
       "sb": 985000
@@ -186380,9 +186390,9 @@
       "n": "선여진",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113195581,
+      "ts": 1797168303414,
       "cn": "선여진",
-      "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/517ff5d5-a847-4610-9b8d-c9ed0521274a-profile_image-300x300.png",
+      "th": "https://i1.hdslb.com/bfs/face/1bf4d1bb6d5c16a8fbe51c299e4f69c4be997375.jpg",
       "sb": 264
     },
     {
@@ -187329,7 +187339,7 @@
       "ts": 1793152354019,
       "cn": "ABStrakBTW",
       "th": "https://yt3.googleusercontent.com/onFAqG6W9Kob5pmft0uxCbG1IfQSNrgDyYEi2NdtzLHBp9pOq34BhGgMfTsM_VLt0l7hb86FGUA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 202
+      "sb": 207
     },
     {
       "k": "c",
@@ -187414,7 +187424,7 @@
       "n": "Elira Pendora 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797113195581,
+      "ts": 1797168303414,
       "cn": "Elira Pendora 【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/JCyRLd80Znc5g28VztowNaT537HODqR_MbIVvwp_QfFials0GWjNXTrEI7HqqtJdmLe2s7iPKg=s900-c-k-c0x00ffffff-no-rj",
       "sb": 513000
@@ -188704,7 +188714,7 @@
       "ts": 1793164880307,
       "cn": "Lida Oriana The Crochet Vtuber",
       "th": "https://yt3.googleusercontent.com/H5h7iAvwl8cNcHx7z7kMHiZEai8A5Y1VzdSGDON4VmWQO-LKJ3A3mMGBR6cfw3MLlFmhKB6rZg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 9990
+      "sb": 10000
     },
     {
       "k": "c",

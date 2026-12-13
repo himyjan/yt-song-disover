@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:29.219Z",
-  "total": 75887,
+  "generatedAt": "2026-12-13T13:38:54.506Z",
+  "total": 75888,
   "regions": [
     {
       "code": "jp",
@@ -170,9 +170,9 @@
     },
     {
       "code": "en",
-      "channels": 39163,
+      "channels": 39164,
       "virtual": {
-        "channels": 39148,
+        "channels": 39149,
         "buckets": [
           "00",
           "01",

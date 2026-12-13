@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:39.050Z",
+  "generatedAt": "2026-12-13T13:39:02.536Z",
   "region": "kr",
   "count": 553,
   "tokens": [
@@ -689,6 +689,7 @@
     "redbull",
     "reflux",
     "reimmomo",
+    "rein",
     "reina",
     "remake",
     "rielle's",
@@ -917,6 +918,7 @@
     "what",
     "wheel",
     "whimsical",
+    "whimsy",
     "wiffy",
     "wilds",
     "will",
@@ -1629,6 +1631,7 @@
     "월향",
     "위기",
     "위피",
+    "윔지",
     "윗랜",
     "유나",
     "유네",
@@ -4549,6 +4552,9 @@
       248
     ],
     [
+      250
+    ],
+    [
       27
     ],
     [
@@ -5426,6 +5432,9 @@
     ],
     [
       505
+    ],
+    [
+      250
     ],
     [
       166
@@ -7876,6 +7885,9 @@
       166
     ],
     [
+      250
+    ],
+    [
       190,
       436,
       446
@@ -9505,6 +9517,7 @@
     6.317164686747284,
     6.317164686747284,
     6.317164686747284,
+    6.317164686747284,
     5.625820933186489,
     6.317164686747284,
     6.317164686747284,
@@ -9729,6 +9742,7 @@
     5.625820933186489,
     5.625820933186489,
     5.625820933186489,
+    6.317164686747284,
     6.317164686747284,
     6.317164686747284,
     6.317164686747284,
@@ -10443,6 +10457,7 @@
     6.317164686747284,
     6.317164686747284,
     6.317164686747284,
+    6.317164686747284,
     5.222156005582473,
     6.317164686747284,
     6.317164686747284,
@@ -10853,7 +10868,7 @@
       "ts": 1793161453748,
       "cn": "Fuwafa",
       "th": "https://yt3.googleusercontent.com/tJAU62TiS45oq21xfr1PD7FBxNimZSElPcIjLMw0jlEyauit3Cs0OKFh3fIrBIZwxZpaad0xwA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 35500
+      "sb": 40400
     },
     {
       "k": "c",
@@ -11238,7 +11253,7 @@
       "ts": 1793123841472,
       "cn": "사랑해말",
       "th": "https://yt3.googleusercontent.com/mFRS8Ex1xhDYDICpaJQ88CnVGZuH-6wiOf3ku9LcqfjqA59hBHVEhSPFm9nD5SqBmIhQzqTp=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 811
+      "sb": 806
     },
     {
       "k": "c",
@@ -11326,7 +11341,7 @@
       "ts": 1793166627506,
       "cn": "모모무네 앨리스 다시보기",
       "th": "https://yt3.googleusercontent.com/2ISha7E9LrlzLOZ3nUHIk4nyy8x-f9iH8yoSas9TB6YFraMHXRt0ChmSSPnsYYzilWsPBdAU=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 305
+      "sb": 329
     },
     {
       "k": "c",
@@ -11590,7 +11605,7 @@
       "ts": 1793126654580,
       "cn": "Nuniesaurus",
       "th": "https://yt3.googleusercontent.com/ytc/AIdro_mDyCuBedkAd71UqBUi5PDJe0fbzsMniPKqTY0BDc3m1Q=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 145
+      "sb": 144
     },
     {
       "k": "c",
@@ -11711,7 +11726,7 @@
       "ts": 1793160796142,
       "cn": "EmiKrey",
       "th": "https://yt3.googleusercontent.com/R1n2tnKPYAwjYQlQa4RDEMD2r0PpMV1MWoWNvcVbROukvM85be3juR-6TrUO_yfLSYqICvYfqA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 1310
+      "sb": 1320
     },
     {
       "k": "c",
@@ -11799,7 +11814,7 @@
       "ts": 1793155935947,
       "cn": "다메하네 DameHane",
       "th": "https://yt3.googleusercontent.com/HDCdIXrNLClyRr7OvpcpDXn3w82KO978Sldvq5KH2wgolXGpyxrM1Qjwd40ZlLECHUV402hcYg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 967
+      "sb": 964
     },
     {
       "k": "c",
@@ -12118,7 +12133,7 @@
       "ts": 1793115172942,
       "cn": "제갈금자",
       "th": "https://yt3.googleusercontent.com/bVlPDX9VXrqasB_3McXAxPlMy35zRBitBsHQFn9GIhPkUCxf6UdXg5HQoz0NXE8bY1oVSAVB=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 106000
+      "sb": 107000
     },
     {
       "k": "c",
@@ -12228,7 +12243,7 @@
       "ts": 1793121464313,
       "cn": "Harundaeyo",
       "th": "https://yt3.googleusercontent.com/-YPccaM2-l2OjgDv_qcRSNswtXHtn56PsDwDZMWqOH9kTEen9jhDYu--YyMT3qS-sS8UyeD5SIE=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 42
+      "sb": 43
     },
     {
       "k": "c",
@@ -12250,7 +12265,7 @@
       "ts": 1793720761959,
       "cn": "페비나이트 (feviknight)",
       "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/2ba11f26-c6e2-435a-95ed-597f54b0eacc-profile_image-300x300.png",
-      "sb": null
+      "sb": 90332
     },
     {
       "k": "c",
@@ -12701,7 +12716,7 @@
       "ts": 1793160874049,
       "cn": "에리스 Eris 【에스더】",
       "th": "https://yt3.googleusercontent.com/3ONjCfNsPd7sA_qhICG5qiiPbzDzPOoBrlySrucXWMrwXyVd8nOXR3X74C1QbUD9yDO4NnOWEBI=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 34000
+      "sb": 34900
     },
     {
       "k": "c",
@@ -13130,7 +13145,7 @@
       "ts": 1793202517751,
       "cn": "코가네 랑 COGANE RANG",
       "th": "https://yt3.googleusercontent.com/uPB3licEAM_-QsMfASj8NZ1tvnPG0cwotQM3joOX9l4mZuoYl0lQ8-sgxl-tZjyasvd1Nax7Sw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 110000
+      "sb": 111000
     },
     {
       "k": "c",
@@ -13240,7 +13255,7 @@
       "ts": 1793132682752,
       "cn": "Yui Yuina",
       "th": "https://yt3.googleusercontent.com/a1XEESNCA9G9vUe4RJMfeWlHv0mtLGJS6ddYYB05WeUMR7TUPOnu5oJRlIHw6LS_R77rao8m=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 904
+      "sb": 903
     },
     {
       "k": "c",
@@ -13427,7 +13442,7 @@
       "ts": 1793115219779,
       "cn": "【카린공주실록】",
       "th": "https://yt3.googleusercontent.com/doawu1S1ChfVrIz38tiyB0EZ0Z7hakKW9_cA-QyV0TTilC6F5RrrcNRZdF1R_YrUxdcVnI5Tuw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4700
+      "sb": 4840
     },
     {
       "k": "c",
@@ -13476,13 +13491,13 @@
     {
       "k": "c",
       "id": "UC1awN1ir_ZqJ8Be-1CJ7j2A",
-      "n": "SadieSonnet (세이디) 🎼📜",
+      "n": "Whimsy Rein (윔지) 🎠🎀",
       "g": "virtual",
       "r": "kr",
       "ts": 1793178164932,
-      "cn": "SadieSonnet (세이디) 🎼📜",
+      "cn": "Whimsy Rein (윔지) 🎠🎀",
       "th": "https://yt3.googleusercontent.com/dZ3tZgYsQiAXygByO_pcCTV_Uv5Y4p07kPy8e6QX2utBlf2yanueFdAzICacKZWZntzjuypuJr4=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 9
+      "sb": 12
     },
     {
       "k": "c",
@@ -13647,7 +13662,7 @@
       "ts": 1793153951692,
       "cn": "아오 AO",
       "th": "https://yt3.googleusercontent.com/00qTtgWtkNwRJ9uT33_Xb1aUKcqcicXsx3k7vf3VhiQBIULWbktdmqe2AM0A--z3LHeKkm668g=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 308
+      "sb": 319
     },
     {
       "k": "c",
@@ -13779,7 +13794,7 @@
       "ts": 1793153476781,
       "cn": "Kyouko Ch. 相浦橋子 아이우라 쿄코",
       "th": "https://yt3.googleusercontent.com/vfNto_1orietkVw-BJRCnlnFpr6NaFk5PsSWNzVoR8lTHm19bUR2kbs2lafVidpYNBcBkuqnKQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 124
+      "sb": 123
     },
     {
       "k": "c",
@@ -13812,7 +13827,7 @@
       "ts": 1793116242967,
       "cn": "월야화랑",
       "th": "https://yt3.googleusercontent.com/SLjoCDXhyDfxN1_v-MCov7W80fyHsDYOoDyQN2RIa_3g2haCrEypT6y6A8BwiJkEPUNXqGnmfw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 4660
+      "sb": 4670
     },
     {
       "k": "c",
@@ -13878,7 +13893,7 @@
       "ts": 1793129771091,
       "cn": "Sana Sunako",
       "th": "https://yt3.googleusercontent.com/HGov4TcBeovv4nE1kv3KhdJkoPbHyFZyw6a9UCl82hu3FXvPuTEQnBzdXoyd7vHYvyFrVWYdPQ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 743
+      "sb": 776
     },
     {
       "k": "c",
@@ -13944,7 +13959,7 @@
       "ts": 1793160307604,
       "cn": "디온 Dion 【PJX】",
       "th": "https://yt3.googleusercontent.com/5Zsa0LRSnYawzRTkC4yh0sUAwvsRqM1xgWE-3Z0Nw4MEQZRXbOfVpJ3N2UEfJEwMZzpU5-cJnw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 10000
+      "sb": 10400
     },
     {
       "k": "c",
@@ -14032,7 +14047,7 @@
       "ts": 1793163190201,
       "cn": "Jin Miri VT",
       "th": "https://yt3.googleusercontent.com/XafZR-jH-o3gJqKTfq3dTOy7dm6pRUCFH5vCVE7wGX7OSvVr0l_Trj6UDku7NWRGvD-I-rt1qnI=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 190
+      "sb": 198
     },
     {
       "k": "c",
@@ -14186,7 +14201,7 @@
       "ts": 1793131816107,
       "cn": "유솜 연구일지 [BuBBlous]",
       "th": "https://yt3.googleusercontent.com/fw_aUZEpICSc1EEJJ2wzPAUQwVpplx575oxUAo8W-YF1OdTaCbk8MPX-OtCK4UkwE0dYk-JO=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 397
+      "sb": 392
     },
     {
       "k": "c",
@@ -14208,7 +14223,7 @@
       "ts": 1793717227976,
       "cn": "깅나리 GINGNARI",
       "th": "https://yt3.googleusercontent.com/9kWoI9XX6x919C3AuSbXzNBy9VG9-gmoVgaetjk5oY8RNy6CEF85HlNKgjBx8EjsG_fQuRr-Hw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 2640
+      "sb": 2660
     },
     {
       "k": "c",
@@ -14494,7 +14509,7 @@
       "ts": 1793115804202,
       "cn": "Saiiren",
       "th": "https://yt3.googleusercontent.com/Wrrbk4e0qwtacJE1Usnz8zZU2SpjFYtfMrcbUNVXPKt2EH6l9b9y7HKBokKkYkny0VvJxTC0kA=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 52300
+      "sb": 52700
     },
     {
       "k": "c",
@@ -14549,7 +14564,7 @@
       "ts": 1793116169381,
       "cn": "니노 선데이",
       "th": "https://yt3.googleusercontent.com/Q6O9OchF0BYQnT8TXElbNxWrKtckiPTEFKpoXf4C1tn2iQGlmBo8SqZTFaqWi6Jz3U2nU84ixkc=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 173000
+      "sb": 174000
     },
     {
       "k": "c",
@@ -14846,7 +14861,7 @@
       "ts": 1793116411497,
       "cn": "코오리 세라 Kori Serah 【V-llage】",
       "th": "https://yt3.googleusercontent.com/M9ziKaX2kMwpuHKWArTjEvneU7oYQxIzBoojRXE0Z5kyP8HOs1Kv5ZNmLl83cIPd1gzgbX4q8zg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 11000
+      "sb": 11200
     },
     {
       "k": "c",

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:39.050Z",
+  "generatedAt": "2026-12-13T13:39:02.536Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
       "entries": 8223,
-      "bytes": 4660053
+      "bytes": 4660726
     },
     {
       "code": "jp",
       "shard": 1,
       "entries": 8223,
-      "bytes": 6762685
+      "bytes": 6762866
     },
     {
       "code": "jp",
@@ -24,7 +24,7 @@
       "code": "cn",
       "shard": 0,
       "entries": 8863,
-      "bytes": 4165964
+      "bytes": 4166093
     },
     {
       "code": "tw",
@@ -42,49 +42,49 @@
       "code": "kr",
       "shard": 0,
       "entries": 553,
-      "bytes": 352706
+      "bytes": 352880
     },
     {
       "code": "en",
       "shard": 0,
       "entries": 11344,
-      "bytes": 4933760
+      "bytes": 4933777
     },
     {
       "code": "en",
       "shard": 1,
       "entries": 11344,
-      "bytes": 4930668
+      "bytes": 4930751
     },
     {
       "code": "en",
       "shard": 2,
       "entries": 11344,
-      "bytes": 4939839
+      "bytes": 4939863
     },
     {
       "code": "en",
       "shard": 3,
       "entries": 11344,
-      "bytes": 6926432
+      "bytes": 6926191
     },
     {
       "code": "en",
       "shard": 4,
-      "entries": 11340,
-      "bytes": 8312111
+      "entries": 11341,
+      "bytes": 8325897
     },
     {
       "code": "id",
       "shard": 0,
       "entries": 1653,
-      "bytes": 962437
+      "bytes": 962339
     },
     {
       "code": "my",
       "shard": 0,
       "entries": 991,
-      "bytes": 652499
+      "bytes": 652517
     },
     {
       "code": "sea",
@@ -105,5 +105,5 @@
       "bytes": 5353997
     }
   ],
-  "total": 119449
+  "total": 119450
 }

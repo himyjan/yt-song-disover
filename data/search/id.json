@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:39.050Z",
+  "generatedAt": "2026-12-13T13:39:02.536Z",
   "region": "id",
   "count": 1653,
   "tokens": [
@@ -26492,7 +26492,7 @@
       "ts": 1793122101296,
       "cn": "Souta Miizuki Ch〖Indie〗",
       "th": "https://yt3.googleusercontent.com/HP3jkyLd0KzN7mEckGJ9ZuB-mt5FVME8mfVFw7i0usJiUufgBqTUpFTVT917hYkYgB3rtxLL=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 543
+      "sb": 544
     },
     {
       "k": "c",
@@ -26580,7 +26580,7 @@
       "ts": 1793115008919,
       "cn": "Souta",
       "th": "https://yt3.googleusercontent.com/UQUxfJ8u1z0h8dEU24SHh6Mbw8-ki4CaQbFImTZbHCkU9g9rXTLOl9TlxPOj_AVemRgoTOTH=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 551
+      "sb": 550
     },
     {
       "k": "c",
@@ -27388,11 +27388,11 @@
     {
       "k": "c",
       "id": "UC16_LzPToPyfpbQAOufVJ5w",
-      "n": "Kibun Bunrai【NeoRise】",
+      "n": "Kibun Bunrai",
       "g": "virtual",
       "r": "id",
       "ts": 1793163858214,
-      "cn": "Kibun Bunrai【NeoRise】",
+      "cn": "Kibun Bunrai",
       "th": "https://yt3.googleusercontent.com/RwdvtlMdyczzqXjLEY2q3TpSY75SFnU5U5M-_LBAzSR0D15P50Q4MgbywScgnLE2IlegsACPVQ=s900-c-k-c0x00ffffff-no-rj",
       "sb": 286
     },
@@ -27570,7 +27570,7 @@
       "ts": 1793123623067,
       "cn": "Two Thousand Islands",
       "th": "https://yt3.googleusercontent.com/i_-NROTo52j-47QrYxAOLjMGWUurNJNyrC6Pw5lBWouNt6PyiEAPwTGvNnqmA5FuZ7MiHaMJ=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 806
+      "sb": 814
     },
     {
       "k": "c",
@@ -29547,10 +29547,10 @@
       "n": "水宫枢",
       "g": "virtual",
       "r": "id",
-      "ts": 1797113224372,
+      "ts": 1797168309241,
       "cn": "水宫枢",
-      "th": "https://i2.hdslb.com/bfs/face/19442f9e47c17ea765998c44f9a4712e3e3f8c60.jpg",
-      "sb": 4796
+      "th": null,
+      "sb": null
     },
     {
       "k": "c",

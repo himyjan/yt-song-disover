@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:29.219Z",
+  "generatedAt": "2026-12-13T13:38:54.506Z",
   "counts": {
-    "channels": 75887,
-    "channelsVirtual": 75849,
+    "channels": 75888,
+    "channelsVirtual": 75850,
     "channelsReal": 38,
-    "channelsSinging": 13061,
+    "channelsSinging": 13060,
     "items": 43562,
     "itemsLive": 1961,
     "itemsUpcoming": 977,
@@ -55,7 +55,7 @@
       "code": "en",
       "label": "English",
       "badge": "🌐",
-      "channels": 39163,
+      "channels": 39164,
       "items": 17553
     },
     {
