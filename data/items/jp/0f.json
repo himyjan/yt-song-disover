@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:23:56.383Z",
+  "generatedAt": "2026-12-13T19:30:12.657Z",
   "items": [
     {
       "id": "bXwu7sNwA9I",
@@ -7618,53 +7618,6 @@
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.383Z",
       "updatedAt": "2026-12-08T19:28:27.263Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "vQXqGniN8_A",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC7yrCBpBQCDCLT69s-vrqZw",
-      "channelName": "生返るるる",
-      "channelKind": "virtual",
-      "region": "jp",
-      "gender": "unknown",
-      "languages": [
-        "ja"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【天地創造(SFC) #14】ルワールから！【 #生返るるる / #Vtuber 】#レトロゲーム　#天地創造",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": "2026-12-08T19:28:23.979Z",
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": "2026-12-08T19:28:23.979Z",
-      "duration": 0,
-      "status": "past",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC7yrCBpBQCDCLT69s-vrqZw",
-          "name": "生返るるる",
-          "kind": "virtual",
-          "region": "jp"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-07T20:32:50.589Z",
-      "updatedAt": "2026-12-08T19:28:23.979Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

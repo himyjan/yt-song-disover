@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-13T19:30:12.657Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -7221,6 +7221,53 @@
       "source": "api",
       "addedAt": "2026-12-05T13:45:06.388Z",
       "updatedAt": "2026-12-05T13:45:06.388Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315772479982",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-E6h4j34boc7i0DF0yEuwg",
+      "channelName": "hanabii77 Ch. 🌸哈娜比77",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【哈娜比】GTA6 p.11｜1214",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-E6h4j34boc7i0DF0yEuwg",
+          "name": "hanabii77 Ch. 🌸哈娜比77",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 64,
+      "source": "api",
+      "addedAt": "2026-12-13T19:30:12.657Z",
+      "updatedAt": "2026-12-13T19:30:12.657Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

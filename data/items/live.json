@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:08:23.140Z",
+  "generatedAt": "2026-12-13T19:30:12.657Z",
   "items": [
     {
       "id": "_Bxko-gI6xE",
@@ -3512,6 +3512,53 @@
       "source": "api",
       "addedAt": "2026-12-08T15:58:03.564Z",
       "updatedAt": "2026-12-08T15:58:03.564Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315772479982",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-E6h4j34boc7i0DF0yEuwg",
+      "channelName": "hanabii77 Ch. 🌸哈娜比77",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【哈娜比】GTA6 p.11｜1214",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-E6h4j34boc7i0DF0yEuwg",
+          "name": "hanabii77 Ch. 🌸哈娜比77",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 64,
+      "source": "api",
+      "addedAt": "2026-12-13T19:30:12.657Z",
+      "updatedAt": "2026-12-13T19:30:12.657Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -13984,6 +14031,100 @@
       "source": "api",
       "addedAt": "2026-11-29T13:46:08.301Z",
       "updatedAt": "2026-11-29T13:46:08.301Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316852240754",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_U1k4TURcVrxzr8AJGf52Q",
+      "channelName": "伊恩 ‧ 法爾曼 / Aeon Falmen",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "1213【雰】雜+吃飯 → 在絲之歌dlc與開恐怖珍珠奶茶店之間反覆橫跳",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_U1k4TURcVrxzr8AJGf52Q",
+          "name": "伊恩 ‧ 法爾曼 / Aeon Falmen",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 22,
+      "source": "api",
+      "addedAt": "2026-12-13T19:30:12.657Z",
+      "updatedAt": "2026-12-13T19:30:12.657Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316852911474",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+      "channelName": "帕芙亞",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "12/13【帕芙亞 】| AI帕帕亂說話 | 全職無性無聲 | 賽博乞丐",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+          "name": "帕芙亞",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 51,
+      "source": "api",
+      "addedAt": "2026-12-13T19:30:12.657Z",
+      "updatedAt": "2026-12-13T19:30:12.657Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

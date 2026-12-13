@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T17:11:58.632Z",
+  "generatedAt": "2026-12-13T19:38:09.152Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 8224,
-      "bytes": 4662762
+      "entries": 8219,
+      "bytes": 4662139
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 8224,
-      "bytes": 6768011
+      "entries": 8219,
+      "bytes": 6766761
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 8222,
-      "bytes": 8340903
+      "entries": 8217,
+      "bytes": 8355269
     },
     {
       "code": "cn",
       "shard": 0,
-      "entries": 8863,
-      "bytes": 4166093
+      "entries": 8859,
+      "bytes": 4165079
     },
     {
       "code": "tw",
       "shard": 0,
-      "entries": 7182,
-      "bytes": 5427141
+      "entries": 7168,
+      "bytes": 5421299
     },
     {
       "code": "hk",
       "shard": 0,
       "entries": 1149,
-      "bytes": 930717
+      "bytes": 930483
     },
     {
       "code": "kr",
@@ -47,32 +47,32 @@
     {
       "code": "en",
       "shard": 0,
-      "entries": 11344,
-      "bytes": 4933777
+      "entries": 11343,
+      "bytes": 4933995
     },
     {
       "code": "en",
       "shard": 1,
-      "entries": 11344,
-      "bytes": 4930751
+      "entries": 11343,
+      "bytes": 4930962
     },
     {
       "code": "en",
       "shard": 2,
-      "entries": 11344,
-      "bytes": 4939951
+      "entries": 11343,
+      "bytes": 4939905
     },
     {
       "code": "en",
       "shard": 3,
-      "entries": 11344,
-      "bytes": 6925862
+      "entries": 11343,
+      "bytes": 6928630
     },
     {
       "code": "en",
       "shard": 4,
       "entries": 11342,
-      "bytes": 8326864
+      "bytes": 8327536
     },
     {
       "code": "id",
@@ -84,7 +84,7 @@
       "code": "my",
       "shard": 0,
       "entries": 991,
-      "bytes": 652517
+      "bytes": 652465
     },
     {
       "code": "sea",
@@ -105,5 +105,5 @@
       "bytes": 5353997
     }
   ],
-  "total": 119480
+  "total": 119443
 }
