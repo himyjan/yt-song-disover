@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:30:12.657Z",
+  "generatedAt": "2026-12-14T21:35:52.135Z",
   "regions": [
     {
       "code": "jp",
@@ -24,7 +24,7 @@
         "0e",
         "0f"
       ],
-      "items": 12655
+      "items": 12659
     },
     {
       "code": "cn",
@@ -144,7 +144,7 @@
         "0e",
         "0f"
       ],
-      "items": 17557
+      "items": 17553
     },
     {
       "code": "id",

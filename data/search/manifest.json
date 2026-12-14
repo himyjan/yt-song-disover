@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T18:29:32.964Z",
+  "generatedAt": "2026-12-14T21:42:25.161Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 8223,
-      "bytes": 4659446
+      "entries": 8221,
+      "bytes": 4659382
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 8223,
-      "bytes": 6761849
+      "entries": 8221,
+      "bytes": 6761590
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 8222,
-      "bytes": 8341130
+      "entries": 8219,
+      "bytes": 8357366
     },
     {
       "code": "cn",
       "shard": 0,
-      "entries": 8863,
-      "bytes": 4166859
+      "entries": 8859,
+      "bytes": 4165879
     },
     {
       "code": "tw",
       "shard": 0,
       "entries": 7168,
-      "bytes": 5424319
+      "bytes": 5421400
     },
     {
       "code": "hk",
       "shard": 0,
       "entries": 1149,
-      "bytes": 930704
+      "bytes": 930484
     },
     {
       "code": "kr",
@@ -47,32 +47,32 @@
     {
       "code": "en",
       "shard": 0,
-      "entries": 11345,
-      "bytes": 4934426
+      "entries": 11342,
+      "bytes": 4933546
     },
     {
       "code": "en",
       "shard": 1,
-      "entries": 11345,
-      "bytes": 4931290
+      "entries": 11342,
+      "bytes": 4930501
     },
     {
       "code": "en",
       "shard": 2,
-      "entries": 11345,
-      "bytes": 4940659
+      "entries": 11342,
+      "bytes": 4939432
     },
     {
       "code": "en",
       "shard": 3,
-      "entries": 11345,
-      "bytes": 6929960
+      "entries": 11342,
+      "bytes": 6926664
     },
     {
       "code": "en",
       "shard": 4,
       "entries": 11341,
-      "bytes": 8326611
+      "bytes": 8325897
     },
     {
       "code": "id",
@@ -84,7 +84,7 @@
       "code": "my",
       "shard": 0,
       "entries": 991,
-      "bytes": 652517
+      "bytes": 652465
     },
     {
       "code": "sea",
@@ -105,5 +105,5 @@
       "bytes": 5353997
     }
   ],
-  "total": 119467
+  "total": 119444
 }

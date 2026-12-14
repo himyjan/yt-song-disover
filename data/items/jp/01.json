@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:30:12.657Z",
+  "generatedAt": "2026-12-14T21:35:52.135Z",
   "items": [
     {
       "id": "6d9k3VEFzx8",
@@ -285,6 +285,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "hCLyZ_LFGQI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC7yrCBpBQCDCLT69s-vrqZw",
+      "channelName": "生返るるる",
+      "channelKind": "virtual",
+      "region": "jp",
+      "gender": "unknown",
+      "languages": [
+        "ja"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🤖週間予定表＆Free Chat🤖",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/hCLyZ_LFGQI/hq720.jpg",
+      "publishedAt": "2028-08-31T08:30:00.000Z",
+      "scheduledStart": "2028-08-31T08:30:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-26T23:49:36.908Z",
+      "duration": -55586424,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7yrCBpBQCDCLT69s-vrqZw",
+          "name": "生返るるる",
+          "kind": "virtual",
+          "region": "jp"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-02T05:52:51.408Z",
+      "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Y3YW1eQBCh8",
       "platform": "youtube",
       "type": "live",
@@ -328,6 +375,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "xTUoTMaP5LM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC7yrCBpBQCDCLT69s-vrqZw",
+      "channelName": "生返るるる",
+      "channelKind": "virtual",
+      "region": "jp",
+      "gender": "unknown",
+      "languages": [
+        "ja"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "2026グッズ年誕生日グッズ発売！！",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/xTUoTMaP5LM/hq720.jpg",
+      "publishedAt": "2028-08-25T11:35:00.000Z",
+      "scheduledStart": "2028-08-25T11:35:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-26T23:49:36.908Z",
+      "duration": -55079124,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7yrCBpBQCDCLT69s-vrqZw",
+          "name": "生返るるる",
+          "kind": "virtual",
+          "region": "jp"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-02T05:52:51.408Z",
+      "updatedAt": "2026-11-26T23:49:36.908Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
