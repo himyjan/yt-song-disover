@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:42:25.161Z",
+  "generatedAt": "2026-12-14T23:02:04.627Z",
   "region": "sea",
   "count": 3375,
   "tokens": [
@@ -3272,6 +3272,7 @@
     "november",
     "now",
     "noxus",
+    "noxyorunagi",
     "noxz",
     "npc",
     "nt",
@@ -21658,6 +21659,9 @@
       1709
     ],
     [
+      739
+    ],
+    [
       1406
     ],
     [
@@ -36509,6 +36513,7 @@
     8.124446855715847,
     8.124446855715847,
     8.124446855715847,
+    8.124446855715847,
     7.026426808699636,
     5.929589143389895,
     7.431595839825622,
@@ -39598,7 +39603,7 @@
       "ts": 1793167090369,
       "cn": "Nanasu Anone",
       "th": "https://yt3.googleusercontent.com/rAzn1SRYmMQaYUJcBrqFSE15u0CUE5jL9_URjdhdFGjGXEwZ0JX448rll_uVKII-wfT0lZ9-eg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 9660
+      "sb": 9650
     },
     {
       "k": "c",
@@ -41358,7 +41363,7 @@
       "ts": 1793754591408,
       "cn": "shaleep.",
       "th": "https://yt3.googleusercontent.com/r3j9q8xLjOxUjNPtj_LXBFhEg8L75Zx0pr_bFDpkgVfkbk2FlRbLVuOK9yoRlXM7copIL11H5g=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 6580
+      "sb": 6570
     },
     {
       "k": "c",
@@ -47248,11 +47253,11 @@
     {
       "k": "c",
       "id": "UC27RYEzhzV3YYWZrlLrcXtA",
-      "n": "NOCTIS Ch『SMP』",
+      "n": "NoxYorunagi『SMP』",
       "g": "virtual",
       "r": "sea",
       "ts": 1793754608456,
-      "cn": "NOCTIS Ch『SMP』",
+      "cn": "NoxYorunagi『SMP』",
       "th": "https://yt3.googleusercontent.com/ibJtFnzkVsz670z3ZEoHvH-wtprt6dqrv6_N3XD9icCYsXcW7muM0qAe5nxOjfOLt_kuXErMOw=s900-c-k-c0x00ffffff-no-rj",
       "sb": 1340
     },
@@ -48992,7 +48997,7 @@
       "ts": 1793754613533,
       "cn": "Leviaz Ch.",
       "th": "https://yt3.googleusercontent.com/x9A8ASj6dSlBgcg4PO_H-EjVbTCRpFULSR0RB3j-HhrECREWuQN5Jkn64xvrDqAzY9JPye3CWAw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 29300
+      "sb": 29400
     },
     {
       "k": "c",
@@ -53084,7 +53089,7 @@
       "ts": 1793754558632,
       "cn": "MALAI ch.【FIXIX TN】",
       "th": "https://yt3.googleusercontent.com/PGJa_bPQo2z55Cr4w7fXpcaVZL-dS2FQdTt_EBVpURUipqNeYAFD_lPGH8ePbHaypVBFq9WD=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 7770
+      "sb": 8080
     },
     {
       "k": "c",
@@ -58584,7 +58589,7 @@
       "ts": 1793754568440,
       "cn": "Kaiyo Ch.",
       "th": "https://yt3.googleusercontent.com/wvI2qbhtKFL7As_YH3ZAEMZfLESgU_uHfeAjamEGtopbVjgqaGDilmsYa3XPPhm4vEY3_T15vw=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 6980
+      "sb": 6970
     },
     {
       "k": "c",
@@ -59321,7 +59326,7 @@
       "ts": 1793754587225,
       "cn": "Sora Myojo《 EXia 》",
       "th": "https://yt3.googleusercontent.com/hAiwOk8NGNj5LOjYRnOqtDpna1Oafsj--5Wf816CyuxqSKUcdIwvOAYy9ZFsnkHVpHttoekrkM0=s900-c-k-c0x00ffffff-no-rj",
-      "sb": 645
+      "sb": 648
     },
     {
       "k": "c",
