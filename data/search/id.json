@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:18:44.681Z",
+  "generatedAt": "2026-12-15T23:56:47.405Z",
   "region": "id",
   "count": 1653,
   "tokens": [
@@ -29737,7 +29737,7 @@
       "ts": 1797315336982,
       "cn": "NIJISANJI ID Official",
       "th": "https://yt3.googleusercontent.com/ytc/AIdro_kjeyCmIdOjQtjwdUoqqcfQLWq0_aM1Dc4qyvaiqgBCPg=s900-c-k-c0x00ffffff-no-rj",
-      "sb": null
+      "sb": 97700
     },
     {
       "k": "c",
