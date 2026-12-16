@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:35:52.135Z",
+  "generatedAt": "2026-12-16T00:44:50.928Z",
   "items": [
     {
       "id": "WDCab5hLu84",
@@ -38103,7 +38103,7 @@
       "channelName": "千鈴めい / Chisuzu mei",
       "channelKind": "virtual",
       "region": "jp",
-      "gender": "male",
+      "gender": "unknown",
       "languages": [
         "ja"
       ],

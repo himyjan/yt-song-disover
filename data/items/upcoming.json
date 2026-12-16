@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:35:52.135Z",
+  "generatedAt": "2026-12-16T00:44:50.928Z",
   "items": [
     {
       "id": "_-wQiG6I_ak",
@@ -30591,7 +30591,7 @@
       "channelName": "千鈴めい / Chisuzu mei",
       "channelKind": "virtual",
       "region": "jp",
-      "gender": "male",
+      "gender": "unknown",
       "languages": [
         "ja"
       ],
@@ -42398,7 +42398,7 @@
       "channelId": "UCBV4WKVnil5WM1LkJUGLmqQ",
       "channelName": "轟希",
       "channelKind": "virtual",
-      "region": "en",
+      "region": "jp",
       "gender": "unknown",
       "languages": [
         "ja"

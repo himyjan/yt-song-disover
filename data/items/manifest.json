@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:56:45.069Z",
+  "generatedAt": "2026-12-16T00:44:50.928Z",
   "regions": [
     {
       "code": "jp",
@@ -24,7 +24,7 @@
         "0e",
         "0f"
       ],
-      "items": 12659
+      "items": 12666
     },
     {
       "code": "cn",
@@ -72,7 +72,7 @@
         "0e",
         "0f"
       ],
-      "items": 2798
+      "items": 2799
     },
     {
       "code": "hk",
@@ -144,7 +144,7 @@
         "0e",
         "0f"
       ],
-      "items": 17553
+      "items": 17546
     },
     {
       "code": "id",
@@ -244,8 +244,8 @@
     }
   ],
   "counts": {
-    "total": 43565,
-    "live": 1964,
+    "total": 43566,
+    "live": 1965,
     "upcoming": 977
   },
   "liveParts": [

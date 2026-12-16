@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T00:44:50.928Z",
   "items": [
     {
       "id": "VwQXd3pe9Mo",
@@ -7645,6 +7645,53 @@
       "source": "api",
       "addedAt": "2026-11-29T13:46:08.301Z",
       "updatedAt": "2026-11-29T13:46:08.301Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "320282854359",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0RKnoIQVBbNjaSd74u8X6g",
+      "channelName": "Sachiko Ch. 清水紗智子",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "11/16🌼諾諾 / 幽梅/ 狸貓拚紫勾勾ing // !貼圖 !checkin //  @shimizusachiko【EN/中文】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0RKnoIQVBbNjaSd74u8X6g",
+          "name": "Sachiko Ch. 清水紗智子",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 17,
+      "source": "api",
+      "addedAt": "2026-12-16T00:44:50.928Z",
+      "updatedAt": "2026-12-16T00:44:50.928Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

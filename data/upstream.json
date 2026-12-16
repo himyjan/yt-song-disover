@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:35:52.139Z",
+  "generatedAt": "2026-12-16T00:44:50.931Z",
   "sources": [
     {
       "id": "vdb",
       "label": "vdb — the Virtual YouTuber Name List Database",
-      "sha": "398be133e71037dd8012505803c76c4f040a4e1b",
-      "committedAt": "2026-12-14T09:58:48Z",
-      "message": "Merge pull request #28763 from dd-center/submit-28762",
-      "checkedAt": "2026-12-14T21:35:52.139Z"
+      "sha": "76bf8e2e009646aa53695220fa6d7f45e1bb090c",
+      "committedAt": "2026-12-15T18:36:56Z",
+      "message": "Merge pull request #29077 from dd-center/submit-29076",
+      "checkedAt": "2026-12-16T00:44:50.931Z"
     },
     {
       "id": "taiwan-tracker",
       "label": "Taiwan VTuber Tracking Data",
-      "sha": "6fdef49acda6212c00c05776fda5a6bad33fc8e3",
-      "committedAt": "2026-12-14T20:45:55Z",
-      "message": "Automatic update at 2026/12/15 04:45",
-      "checkedAt": "2026-12-14T21:35:52.139Z"
+      "sha": "1a4680f50a4e6fc5f80e2b9509d445b829186ec3",
+      "committedAt": "2026-12-15T23:58:41Z",
+      "message": "Automatic update at 2026/12/16 07:58",
+      "checkedAt": "2026-12-16T00:44:50.931Z"
     },
     {
       "id": "music-dataset",
@@ -24,7 +24,7 @@
       "sha": "8fa1ef8c1ab54cfd0ef858b3942ac8acee5863b1",
       "committedAt": "2022-06-23T16:05:50Z",
       "message": "Merge pull request #2 from meihei3/dependabot/pip/httplib2-0.19.0",
-      "checkedAt": "2026-12-14T21:35:52.139Z"
+      "checkedAt": "2026-12-16T00:44:50.931Z"
     }
   ]
 }
