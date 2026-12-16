@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T08:22:52.812Z",
+  "generatedAt": "2026-12-16T16:11:46.659Z",
   "counts": {
     "channels": 75922,
     "channelsVirtual": 75884,
@@ -20,35 +20,35 @@
       "code": "jp",
       "label": "Japan",
       "badge": "🇯🇵",
-      "channels": 12016,
+      "channels": 12018,
       "items": 25490
     },
     {
       "code": "cn",
       "label": "China",
       "badge": "🇨🇳",
-      "channels": 8763,
+      "channels": 8759,
       "items": 200
     },
     {
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
-      "channels": 4370,
+      "channels": 4371,
       "items": 5630
     },
     {
       "code": "hk",
       "label": "Hong Kong",
       "badge": "🇭🇰",
-      "channels": 712,
+      "channels": 714,
       "items": 879
     },
     {
       "code": "kr",
       "label": "Korea",
       "badge": "🇰🇷",
-      "channels": 415,
+      "channels": 417,
       "items": 275
     },
     {
@@ -83,7 +83,7 @@
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
-      "channels": 6672,
+      "channels": 6669,
       "items": 15405
     }
   ],
