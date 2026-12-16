@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:07:21.683Z",
+  "generatedAt": "2026-12-16T06:11:05.219Z",
   "counts": {
-    "channels": 75898,
-    "channelsVirtual": 75860,
+    "channels": 75922,
+    "channelsVirtual": 75884,
     "channelsReal": 38,
-    "channelsSinging": 13057,
+    "channelsSinging": 13060,
     "items": 43566,
     "itemsLive": 1965,
     "itemsUpcoming": 977,
@@ -20,42 +20,42 @@
       "code": "jp",
       "label": "Japan",
       "badge": "🇯🇵",
-      "channels": 12009,
+      "channels": 12016,
       "items": 12666
     },
     {
       "code": "cn",
       "label": "China",
       "badge": "🇨🇳",
-      "channels": 8755,
+      "channels": 8763,
       "items": 100
     },
     {
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
-      "channels": 4372,
+      "channels": 4370,
       "items": 2799
     },
     {
       "code": "hk",
       "label": "Hong Kong",
       "badge": "🇭🇰",
-      "channels": 713,
+      "channels": 712,
       "items": 437
     },
     {
       "code": "kr",
       "label": "Korea",
       "badge": "🇰🇷",
-      "channels": 416,
+      "channels": 415,
       "items": 138
     },
     {
       "code": "en",
       "label": "English",
       "badge": "🌐",
-      "channels": 39166,
+      "channels": 39171,
       "items": 17546
     },
     {
@@ -83,7 +83,7 @@
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
-      "channels": 6664,
+      "channels": 6672,
       "items": 7657
     }
   ],
