@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:30:12.657Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -2306,6 +2306,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316927499251",
+      "platform": "twitch",
+      "url": "https://twitch.tv/fatsheep0621",
+      "type": "live",
+      "channelId": "UCtX4DTbLi4nHLi5Wl8V3j2Q",
+      "channelName": "羊咩羊咩",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "12/16【咩繪】末日崛起上映了耶 委託開放中!🎄聖誕節驚喜包開放中🎄",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fatsheep0621-640x360.jpg",
+      "publishedAt": "2026-12-16T05:02:44Z",
+      "scheduledStart": "2026-12-16T05:02:44Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCtX4DTbLi4nHLi5Wl8V3j2Q",
+          "name": "羊咩羊咩",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:15.629Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315814067568",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ragdust1995",
+      "type": "live",
+      "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+      "channelName": "抹布 Rag Dust",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "絕命雙補",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ragdust1995-640x360.jpg",
+      "publishedAt": "2026-12-16T04:32:11Z",
+      "scheduledStart": "2026-12-16T04:32:11Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+          "name": "抹布 Rag Dust",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:20.560Z",
+      "updatedAt": "2026-12-16T07:56:20.560Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "cZhrWBT2g_0",
       "platform": "youtube",
       "type": "live",
@@ -2583,7 +2677,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:14.282Z",
-      "updatedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7079,7 +7173,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7695,6 +7789,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "NEMDTn1gt7Y",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCZDzR5IPDY6mw0QwYI4sauQ",
+      "channelName": "黑薔薇優璃愛【Stu. Huayu】",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【午安雜談】✨我還是放棄講那個怪頻道了，隨便聊聊！✨#初見歡迎【黑薔薇優璃愛】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZDzR5IPDY6mw0QwYI4sauQ",
+          "name": "黑薔薇優璃愛【Stu. Huayu】",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:31.110Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "OLAK5uy_ljNVmsDb56me3vPrPb6hDCeaayZvpt_BI",
       "platform": "youtube",
       "url": "https://www.youtube.com/playlist?list=OLAK5uy_ljNVmsDb56me3vPrPb6hDCeaayZvpt_BI",
@@ -7792,6 +7933,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "RucJ8J2Tn5o",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCyx6GulFetGN9I8gvBsy_Xw",
+      "channelName": "Fingla Ch.芬格拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【#惡靈古堡6  】Jacky篇來囉囉囉囉囉【#ゲーム個人勢 / Fingla】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyx6GulFetGN9I8gvBsy_Xw",
+          "name": "Fingla Ch.芬格拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:31.110Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "UhZ0i6GATGw",
       "platform": "youtube",
       "type": "live",
@@ -7811,7 +7999,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-02-28T01:30:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -7834,7 +8022,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-02T12:03:06.070Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

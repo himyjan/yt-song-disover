@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "fOoSqyr8QAA",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
       "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kSAXm7GSnvk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
+      "channelName": "eValorr ch. 海豚",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【#原神】『她所眷愛的世界』 | 7.3版本前瞻節目 ft. @Yansu0925 @chueyvt |【eValorr 海豚】#malaysiavtuber #歡迎初見 #歡迎降落",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:56:15.629Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:56:15.629Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
+          "name": "eValorr ch. 海豚",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1146,20 +1193,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "kSAXm7GSnvk",
+      "id": "Hrks4wP_JKA",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
-      "channelName": "eValorr ch. 海豚",
+      "channelId": "UCHz3PeU1RRcY9vJDSqsigIA",
+      "channelName": "Liliana Vampaia Ch. 吸血鬼 リリアナ",
       "channelKind": "virtual",
       "region": "my",
-      "gender": "male",
+      "gender": "female",
       "languages": [
         "ms"
       ],
       "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【#原神】『她所眷愛的世界』 | 7.3版本前瞻節目 ft. @Yansu0925 @chueyvt |【eValorr 海豚】#malaysiavtuber #歡迎初見 #歡迎降落",
+      "variant": "female_vtuber",
+      "title": "[Snowmelt Blessings] Blessings of Happiness | ASMR Roleplay",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1175,8 +1222,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
-          "name": "eValorr ch. 海豚",
+          "channelId": "UCHz3PeU1RRcY9vJDSqsigIA",
+          "name": "Liliana Vampaia Ch. 吸血鬼 リリアナ",
           "kind": "virtual",
           "region": "my"
         }
@@ -1187,8 +1234,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-04T09:08:21.384Z",
+      "addedAt": "2026-12-16T07:55:27.400Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

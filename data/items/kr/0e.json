@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "3QIDwnVt1d0",
@@ -70,9 +70,9 @@
       "publishedAt": "2026-12-10T23:56:56Z",
       "scheduledStart": "2026-12-10T23:56:56Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-16T07:55:31.110Z",
+      "duration": 460715,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:22.152Z",
-      "updatedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

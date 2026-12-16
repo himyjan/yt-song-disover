@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "L0nuUzGRTSA",
@@ -1500,6 +1500,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-02T11:59:38.335Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "T7wJF3mGCM0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCtGgHePeV6ePoTtlEspXJbQ",
+      "channelName": "Nakula Nalendra【PANDAVVA】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "REVIEW #NAKULAHIR2026 PT.2!!【PANDAVVA】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCtGgHePeV6ePoTtlEspXJbQ",
+          "name": "Nakula Nalendra【PANDAVVA】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:31.110Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

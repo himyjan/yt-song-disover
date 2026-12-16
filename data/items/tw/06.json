@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "dwli_-WpTr4",
@@ -2161,6 +2161,194 @@
       "source": "api",
       "addedAt": "2026-10-25T11:22:49.894Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "AVfW1-BESI4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC6pOQrqDBllg6Dlr4zQIdig",
+      "channelName": "Pool Loop Ch. 波·路譜",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【#金V獎 × 傳火馬拉松】邊慢跑邊唱歌？！主播肺活量大考驗，到底能撐幾首歌？史上最喘聖火傳遞挑戰開跑  | 波‧路譜 Pool Loop",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:56:16.767Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:56:16.767Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC6pOQrqDBllg6Dlr4zQIdig",
+          "name": "Pool Loop Ch. 波·路譜",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:21.776Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "TXyal7ebTRE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCcQ-1On2uwnJQXpK27A4GbQ",
+      "channelName": "和澄シン二ィ / kazumi sinni",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【#雜談】天氣轉冷了🥹那就來聊天準備入睡吧💤| ◈和澄シン二ィ @kazumi_sinni_919  | 歡迎聊天、初見、降落💜",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:55:27.400Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:55:27.400Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcQ-1On2uwnJQXpK27A4GbQ",
+          "name": "和澄シン二ィ / kazumi sinni",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:34.822Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316432360168",
+      "platform": "twitch",
+      "url": "https://twitch.tv/characat_vtuber",
+      "type": "live",
+      "channelId": "UCQZG4cTJKFPbA_hgb0Fc20Q",
+      "channelName": "小貓查拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🩷來玩Warframe刷東西 聊聊天🩷｜歡迎初見",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_characat_vtuber-640x360.jpg",
+      "publishedAt": "2026-12-16T05:34:31Z",
+      "scheduledStart": "2026-12-16T05:34:31Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQZG4cTJKFPbA_hgb0Fc20Q",
+          "name": "小貓查拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:52.028Z",
+      "updatedAt": "2026-12-16T07:55:52.028Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316926944243",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nidnid07",
+      "type": "live",
+      "channelId": "UC-zb5x9qibhXiwlBOYhjvwA",
+      "channelName": "Nid",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "剃骨好玩的基礎練習 | 雙平台直播   | 目標明年也要參加水餃盃   |  請幫我按個追隨謝謝 | @NIDNID07",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nidnid07-640x360.jpg",
+      "publishedAt": "2026-12-16T01:45:37Z",
+      "scheduledStart": "2026-12-16T01:45:37Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-zb5x9qibhXiwlBOYhjvwA",
+          "name": "Nid",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:20.560Z",
+      "updatedAt": "2026-12-16T07:56:20.560Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7216,7 +7404,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7503,53 +7691,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "AVfW1-BESI4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC6pOQrqDBllg6Dlr4zQIdig",
-      "channelName": "Pool Loop Ch. 波·路譜",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "female",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【#金V獎 × 傳火馬拉松】邊慢跑邊唱歌？！主播肺活量大考驗，到底能撐幾首歌？史上最喘聖火傳遞挑戰開跑  | 波‧路譜 Pool Loop",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC6pOQrqDBllg6Dlr4zQIdig",
-          "name": "Pool Loop Ch. 波·路譜",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-10T07:51:21.776Z",
-      "updatedAt": "2026-12-10T07:51:21.776Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "OLAK5uy_kKVFRA3pmyDSFqoGPRK-ffFRAIC1bPq38",
       "platform": "youtube",
       "url": "https://www.youtube.com/playlist?list=OLAK5uy_kKVFRA3pmyDSFqoGPRK-ffFRAIC1bPq38",
@@ -7642,7 +7783,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-09T04:19:14.542Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7694,20 +7835,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "TXyal7ebTRE",
+      "id": "uJ_CtUTB4nM",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCcQ-1On2uwnJQXpK27A4GbQ",
-      "channelName": "和澄シン二ィ / kazumi sinni",
+      "channelId": "UCVyNq-ETce47XaMI-bbKZxQ",
+      "channelName": "沐沐菟栮 MumuTuer Ch.",
       "channelKind": "virtual",
       "region": "tw",
-      "gender": "unknown",
+      "gender": "female",
       "languages": [
         "zh-Hant"
       ],
       "isAi": false,
-      "variant": "vtuber",
-      "title": "【#雜談】天氣轉冷了🥹那就來聊天準備入睡吧💤| ◈和澄シン二ィ @kazumi_sinni_919  | 歡迎聊天、初見、降落💜",
+      "variant": "female_vtuber",
+      "title": "【#時光倒流】一秒掉進時光隧道！𝟐𝟎𝟏𝟕年的歌，你還記得幾首？",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -7723,8 +7864,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCcQ-1On2uwnJQXpK27A4GbQ",
-          "name": "和澄シン二ィ / kazumi sinni",
+          "channelId": "UCVyNq-ETce47XaMI-bbKZxQ",
+          "name": "沐沐菟栮 MumuTuer Ch.",
           "kind": "virtual",
           "region": "tw"
         }
@@ -7735,8 +7876,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-11T01:09:34.822Z",
-      "updatedAt": "2026-12-11T01:09:34.822Z",
+      "addedAt": "2026-12-16T07:55:27.400Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7830,7 +7971,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

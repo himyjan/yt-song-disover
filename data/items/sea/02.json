@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "tWdfSobAXFQ",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316432061416",
+      "platform": "twitch",
+      "url": "https://twitch.tv/moonypixl",
+      "type": "live",
+      "channelId": "UCV9tcXX6V9_xSPuWFKxvaBg",
+      "channelName": "MoonyPixl",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🟣 HER MAJESTY THE TSARITSA IS HERE! SOME PULLS THEN WE START THE ARCHON QUEST | !schedule !socials !newvid",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moonypixl-640x360.jpg",
+      "publishedAt": "2026-12-16T04:00:59Z",
+      "scheduledStart": "2026-12-16T04:00:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCV9tcXX6V9_xSPuWFKxvaBg",
+          "name": "MoonyPixl",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:16.767Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4157,6 +4204,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "8LXmIKbq8Nw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLWuDHSv5EWSQqAxar2YTlw",
+      "channelName": "Akilah Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【🔴Christmasing Around】ไหนใครเด็กดี พี่มีของขวัญมาให้🎊🎉【Majinova】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLWuDHSv5EWSQqAxar2YTlw",
+          "name": "Akilah Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:20.560Z",
+      "updatedAt": "2026-12-16T07:56:20.560Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "LW1at17AY-Q",
       "platform": "youtube",
       "type": "live",
@@ -4199,7 +4293,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T00:16:25.854Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "q71fxH7RQ-k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCO0NANkx_kVNnTomK94zpPA",
+      "channelName": "Miyuora Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Hello Kitty Party Land】cute sanrio party game :3",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCO0NANkx_kVNnTomK94zpPA",
+          "name": "Miyuora Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:52.028Z",
+      "updatedAt": "2026-12-16T07:55:52.028Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

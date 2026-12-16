@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "l8ZkSW7XTvM",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-11-01T04:35:27.571Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "W2V5e3YQ4to",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCRse2GZURf_pRlopKC2tZNA",
+      "channelName": "三日月ラッコ【香港Vtuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": true,
+      "variant": "ai_vtuber",
+      "title": "【辣玩具】開箱圍方Hottoys Pop Up戰利品｜前進500訂！🐈‍⬛廣東話直播🌙 #hottoys #hottoyscollectibles",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:56:13.702Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:56:13.702Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCRse2GZURf_pRlopKC2tZNA",
+          "name": "三日月ラッコ【香港Vtuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:04.846Z",
+      "updatedAt": "2026-12-16T07:56:13.702Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -750,53 +797,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-10-31T10:12:57.891Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "W2V5e3YQ4to",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCRse2GZURf_pRlopKC2tZNA",
-      "channelName": "三日月ラッコ【香港Vtuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": true,
-      "variant": "ai_vtuber",
-      "title": "【辣玩具】開箱圍方Hottoys Pop Up戰利品｜前進500訂！🐈‍⬛廣東話直播🌙 #hottoys #hottoyscollectibles",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCRse2GZURf_pRlopKC2tZNA",
-          "name": "三日月ラッコ【香港Vtuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-08T07:01:04.846Z",
-      "updatedAt": "2026-12-11T01:09:47.030Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

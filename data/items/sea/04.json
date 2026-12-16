@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "0luc0JQ8QBY",
@@ -379,6 +379,59 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316459497065",
+      "platform": "twitch",
+      "url": "https://twitch.tv/karoshin",
+      "type": "live",
+      "channelId": "UCbrGy_wYfI1fb41KshPHE_g",
+      "channelName": "KaroShin シン Ch. 【Vizora Connect 】",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【POKEMON X NUZLOCKE】6th badge time? |  !discord !socials !cover !kofi",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_karoshin-640x360.jpg",
+      "publishedAt": "2026-12-16T06:03:17Z",
+      "scheduledStart": "2026-12-16T06:03:17Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCbrGy_wYfI1fb41KshPHE_g",
+          "name": "KaroShin シン Ch. 【Vizora Connect 】",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "NUZLOCKE 6th badge time?",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:16.767Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "9b4VWUUgd7I",
       "platform": "youtube",
       "type": "live",
@@ -446,9 +499,9 @@
       "publishedAt": "2026-12-10T21:54:08Z",
       "scheduledStart": "2026-12-10T21:54:08Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-16T07:55:53.924Z",
+      "duration": 468105,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +521,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:24.812Z",
-      "updatedAt": "2026-12-11T01:09:24.812Z",
+      "updatedAt": "2026-12-16T07:55:53.924Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4437,7 +4490,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:21.730Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4531,7 +4584,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-04T18:17:23.382Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "sk8muXqXGto",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCqxS4qNzJUWdPgR2UdLpemA",
+      "channelName": "Akito Q Flame『VW』",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔥ขอเทสระบบหน่อย ทำทุกอย่างที่อยากทำ - 【Q Akito】🍧",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": "🔥ขอเทสระบบหน่อย ทำทุกอย่างที่อยากทำ",
+      "originalArtist": "【Q Akito】🍧",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCqxS4qNzJUWdPgR2UdLpemA",
+          "name": "Akito Q Flame『VW』",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:27.400Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

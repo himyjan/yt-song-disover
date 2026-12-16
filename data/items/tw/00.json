@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:44:50.928Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "VwQXd3pe9Mo",
@@ -1973,6 +1973,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315813614704",
+      "platform": "twitch",
+      "url": "https://twitch.tv/q20781",
+      "type": "live",
+      "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+      "channelName": "阿宏遊戲實況 hong's Game Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 2026/12/16 】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_q20781-640x360.jpg",
+      "publishedAt": "2026-12-16T00:54:16Z",
+      "scheduledStart": "2026-12-16T00:54:16Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+          "name": "阿宏遊戲實況 hong's Game Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:31.110Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7788,7 +7835,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7882,7 +7929,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:24.098Z",
-      "updatedAt": "2026-12-11T01:09:34.822Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

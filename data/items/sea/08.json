@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "nsacy97jgsg",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-28T04:53:59.935Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "_qDwKaDrSfc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCASukO4m2BR4uqZH0XlH1IA",
+      "channelName": "AlpacaALAL Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【  Live 🔴 】 Valorant : มาาาาาาาาาาาาาาาาาาาาาาาาาาาาา",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:55:52.028Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:55:52.028Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCASukO4m2BR4uqZH0XlH1IA",
+          "name": "AlpacaALAL Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:51.226Z",
+      "updatedAt": "2026-12-16T07:55:52.028Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4006,53 +4053,6 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-10-30T07:01:41.522Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "_qDwKaDrSfc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCASukO4m2BR4uqZH0XlH1IA",
-      "channelName": "AlpacaALAL Ch.",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【  Live 🔴 】 Valorant : มาาาาาาาาาาาาาาาาาาาาาาาาาาาาา",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCASukO4m2BR4uqZH0XlH1IA",
-          "name": "AlpacaALAL Ch.",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-11T01:09:51.226Z",
-      "updatedAt": "2026-12-11T01:09:51.226Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

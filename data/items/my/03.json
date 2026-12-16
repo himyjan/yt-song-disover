@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -234,6 +234,100 @@
       "source": "api",
       "addedAt": "2026-11-02T05:52:58.691Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "BnFdUmUoYRc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLQjYlUFWOnKz5Bah1lutTA",
+      "channelName": "Gin ch. 銀",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【CRAYON CUP: VALORANT Act 2】DAY1",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:56:15.629Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:56:15.629Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLQjYlUFWOnKz5Bah1lutTA",
+          "name": "Gin ch. 銀",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316432466920",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mifflueazuna",
+      "type": "live",
+      "channelId": "UCfJ2jtvboVl9s3LItgcMjPQ",
+      "channelName": "Mifflue Azuna 🍡【Project Orbit】",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "standing menacingly 【YAP + GEOGUESSR 🌏】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mifflueazuna-640x360.jpg",
+      "publishedAt": "2026-12-16T06:03:57Z",
+      "scheduledStart": "2026-12-16T06:03:57Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfJ2jtvboVl9s3LItgcMjPQ",
+          "name": "Mifflue Azuna 🍡【Project Orbit】",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 22,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:13.702Z",
+      "updatedAt": "2026-12-16T07:56:13.702Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1387,53 +1481,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "BnFdUmUoYRc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCLQjYlUFWOnKz5Bah1lutTA",
-      "channelName": "Gin ch. 銀",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【CRAYON CUP: VALORANT Act 2】DAY1",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCLQjYlUFWOnKz5Bah1lutTA",
-          "name": "Gin ch. 銀",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-09T04:18:30.756Z",
-      "updatedAt": "2026-12-09T18:17:24.976Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "C0uoZz9Qsgw",
       "platform": "youtube",
       "type": "live",
@@ -1476,7 +1523,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-04T18:17:23.382Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1523,7 +1570,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:22.152Z",
-      "updatedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

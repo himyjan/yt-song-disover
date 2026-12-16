@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "gT4rQWu8y0M",
@@ -1359,6 +1359,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-10-31T03:16:20.180Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "lzilQbjxL1I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCEEjzfDy_jOTjVpQy8DxTag",
+      "channelName": "HigiLLLL",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "(raid台歡迎)DC同步視聽一個部門的誕生Dog Day Evening",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCEEjzfDy_jOTjVpQy8DxTag",
+          "name": "HigiLLLL",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:16.767Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

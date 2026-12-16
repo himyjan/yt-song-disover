@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316481797866",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dodosama_vt",
+      "type": "live",
+      "channelId": "UCNY5h8O5KVJLjO6_iHmuXjg",
+      "channelName": "Dodosama_VT",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "| [EN / ID] ~ me want to pen you",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dodosama_vt-640x360.jpg",
+      "publishedAt": "2026-12-16T07:07:05Z",
+      "scheduledStart": "2026-12-16T07:07:05Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNY5h8O5KVJLjO6_iHmuXjg",
+          "name": "Dodosama_VT",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:16.767Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316459005162",
       "platform": "twitch",
       "url": "https://twitch.tv/dodosama_vt",
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-10T23:28:36Z",
       "scheduledStart": "2026-12-10T23:28:36Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-16T07:56:16.767Z",
+      "duration": 462460,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:52.353Z",
-      "updatedAt": "2026-12-11T01:09:52.353Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -305,9 +352,9 @@
       "publishedAt": "2026-12-10T23:03:27Z",
       "scheduledStart": "2026-12-10T23:03:27Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-16T07:55:31.110Z",
+      "duration": 463924,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -327,7 +374,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:22.152Z",
-      "updatedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

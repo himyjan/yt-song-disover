@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "YUoMGTOHolM",
@@ -1265,6 +1265,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-10-31T18:28:48.263Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "1WaHsAZyyDI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCPh7iUftRQfRmxOLsIquOiQ",
+      "channelName": "龍川星角⚔️【HKVtuber】⭐",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【League of Legends】星求大戰 @LOL ARAM #58【龍川星角/HKVtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCPh7iUftRQfRmxOLsIquOiQ",
+          "name": "龍川星角⚔️【HKVtuber】⭐",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:16.767Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "5mBK03NffV4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCweHXTXCAayLzqkMgz4cg3Q",
+      "channelName": "【井上エンタ】Inoueenta ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Melty Blood Type Lumina】超經典遊戲重遊(二)",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCweHXTXCAayLzqkMgz4cg3Q",
+          "name": "【井上エンタ】Inoueenta ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:53.924Z",
+      "updatedAt": "2026-12-16T07:55:53.924Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

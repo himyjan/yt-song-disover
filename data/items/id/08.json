@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "xJhOd4DyEL4",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316459147113",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hisetaphinia",
+      "type": "live",
+      "channelId": "UCN84ypKX4Sf2JGoV6rnjiuA",
+      "channelName": "Phinia ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ini game romance kah?",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hisetaphinia-640x360.jpg",
+      "publishedAt": "2026-12-16T04:00:36Z",
+      "scheduledStart": "2026-12-16T04:00:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN84ypKX4Sf2JGoV6rnjiuA",
+          "name": "Phinia ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:13.702Z",
+      "updatedAt": "2026-12-16T07:56:13.702Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1547,6 +1594,53 @@
       "source": "api",
       "addedAt": "2026-10-24T15:54:59.721Z",
       "updatedAt": "2026-10-25T16:14:08.234Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "mGXx3UB00E0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCwT2-w5LP8L3cwQ-GX5v0aw",
+      "channelName": "Mangata Bulan [ マンガタ ブラン ]",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Study Japanese With Me | Hiragana Part 8 #Meet9 #batch4  #live",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCwT2-w5LP8L3cwQ-GX5v0aw",
+          "name": "Mangata Bulan [ マンガタ ブラン ]",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:27.400Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

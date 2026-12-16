@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "_FRpoKpDam0",
@@ -1214,6 +1214,53 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-10-30T07:01:41.522Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "IrfUak5WDG4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCS1awAX2undU4XKwiAVWfOA",
+      "channelName": "秋一 Chevaly【HKVTuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【遊戲實況】試玩Quarantine Zone開發團隊的新作！更大的地圖，更多的喪屍？《Quarantine Zombies - Prologue 2》【秋一 / HKVtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "【遊戲實況】試玩Quarantine Zone開發團隊的新作！更大的地圖，更多的喪屍？《Quarantine Zombies",
+      "originalArtist": "Prologue 2》【秋一 / HKVtuber】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCS1awAX2undU4XKwiAVWfOA",
+          "name": "秋一 Chevaly【HKVTuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:31.110Z",
+      "updatedAt": "2026-12-16T07:55:31.110Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:11:05.219Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "counts": {
     "channels": 75922,
     "channelsVirtual": 75884,
     "channelsReal": 38,
     "channelsSinging": 13060,
-    "items": 43566,
-    "itemsLive": 1965,
-    "itemsUpcoming": 977,
+    "items": 44213,
+    "itemsLive": 968,
+    "itemsUpcoming": 953,
     "itemsVideo": 0,
     "itemsPlaylist": 922,
     "itemsCover": 7,
@@ -21,70 +21,70 @@
       "label": "Japan",
       "badge": "🇯🇵",
       "channels": 12016,
-      "items": 12666
+      "items": 25490
     },
     {
       "code": "cn",
       "label": "China",
       "badge": "🇨🇳",
       "channels": 8763,
-      "items": 100
+      "items": 200
     },
     {
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
       "channels": 4370,
-      "items": 2799
+      "items": 5630
     },
     {
       "code": "hk",
       "label": "Hong Kong",
       "badge": "🇭🇰",
       "channels": 712,
-      "items": 437
+      "items": 879
     },
     {
       "code": "kr",
       "label": "Korea",
       "badge": "🇰🇷",
       "channels": 415,
-      "items": 138
+      "items": 275
     },
     {
       "code": "en",
       "label": "English",
       "badge": "🌐",
       "channels": 39171,
-      "items": 17546
+      "items": 35397
     },
     {
       "code": "id",
       "label": "Indonesia",
       "badge": "🇮🇩",
       "channels": 1131,
-      "items": 522
+      "items": 1054
     },
     {
       "code": "my",
       "label": "Malaysia",
       "badge": "🇲🇾",
       "channels": 618,
-      "items": 373
+      "items": 757
     },
     {
       "code": "sea",
       "label": "SEA",
       "badge": "🌏",
       "channels": 2054,
-      "items": 1328
+      "items": 2692
     },
     {
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
       "channels": 6672,
-      "items": 7657
+      "items": 15405
     }
   ],
   "quota": {

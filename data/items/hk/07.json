@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "nDUrgLUVYUo",
@@ -422,6 +422,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "j19Ed2kG6lY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-N4iv29wulN7lQ5i58wKZg",
+      "channelName": "Nozomi Ch. 水澄のぞみ",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【GTA6】【爆機】【#21】GTAAAAAA！？【香港VTUBER】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:55:27.400Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:55:27.400Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-N4iv29wulN7lQ5i58wKZg",
+          "name": "Nozomi Ch. 水澄のぞみ",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:34.822Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1362,53 +1409,6 @@
       "source": "api",
       "addedAt": "2026-10-31T18:28:43.086Z",
       "updatedAt": "2026-11-01T09:00:51.855Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "j19Ed2kG6lY",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC-N4iv29wulN7lQ5i58wKZg",
-      "channelName": "Nozomi Ch. 水澄のぞみ",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【GTA6】【爆機】【#21】GTAAAAAA！？【香港VTUBER】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC-N4iv29wulN7lQ5i58wKZg",
-          "name": "Nozomi Ch. 水澄のぞみ",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-11T01:09:34.822Z",
-      "updatedAt": "2026-12-11T01:09:34.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

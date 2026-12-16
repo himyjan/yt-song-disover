@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "_j7R0VjJ-ps",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
       "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316459622761",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kontonnekohime",
+      "type": "live",
+      "channelId": "UCgkOld7IFvwRY00v3EFhLOw",
+      "channelName": "混沌猫姬",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "玩鸣潮~ 欢迎挂台~（没开麦）~  / Playing Wuthering Waves~ Feel free to stay and relax~ （No Mic)",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kontonnekohime-640x360.jpg",
+      "publishedAt": "2026-12-16T06:47:19Z",
+      "scheduledStart": "2026-12-16T06:47:19Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgkOld7IFvwRY00v3EFhLOw",
+          "name": "混沌猫姬",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:52.028Z",
+      "updatedAt": "2026-12-16T07:55:52.028Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

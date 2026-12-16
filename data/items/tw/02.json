@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:30:12.657Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -7887,6 +7887,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "3dKUqJ_SMkM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCSnJ7To9jR42Xx3Puf1Ar6Q",
+      "channelName": "Ness9s ch. 奈斯糖",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【生日拆禮】提前慶生！今年也要一起創造回憶♡（12/22 還有生日企劃喔！）｜Ness9s奈斯糖｜Ness9s奈斯糖",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCSnJ7To9jR42Xx3Puf1Ar6Q",
+          "name": "Ness9s ch. 奈斯糖",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:53.924Z",
+      "updatedAt": "2026-12-16T07:55:53.924Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "6-YwtKC2dB4",
       "platform": "youtube",
       "type": "live",
@@ -7929,7 +7976,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7976,7 +8023,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8117,7 +8164,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8211,7 +8258,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:21.776Z",
-      "updatedAt": "2026-12-11T01:09:52.353Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8313,6 +8360,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "ULdKiccN4aY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCjtSOVAtEqcMV1lV0B5XWXw",
+      "channelName": "弎陸蒂36 ch. -VTuber",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【36新聞電台#78】台64輾死女12名駕駛喊「不知是人」｜愛吃生牛肉「體內養出4米巨蟲」｜中國人整箱「冷凍扇貝」倒海裡放生｜ #新聞 #時事 #弎陸蒂 #降落歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjtSOVAtEqcMV1lV0B5XWXw",
+          "name": "弎陸蒂36 ch. -VTuber",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:27.400Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "xBRVg_jeSc4",
       "platform": "youtube",
       "type": "live",
@@ -8355,7 +8449,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

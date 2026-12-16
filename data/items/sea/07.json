@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "dDiG_ixrbgY",
@@ -144,6 +144,153 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "LDQHAxYmTUE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+      "channelName": "Green TH นายเขียว",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴LIVE] ไง!! โจเอลลลลลลล!!!!!!!! | Roblox",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:56:20.560Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:56:20.560Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+          "name": "Green TH นายเขียว",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:29.530Z",
+      "updatedAt": "2026-12-16T07:56:20.560Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316459771241",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dambavt",
+      "type": "live",
+      "channelId": "UCXMibpcGXXxfwiz_lIqcB3A",
+      "channelName": "TheDamba",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[TAG/EN] Pulling for the Tsaritsa!!!!!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dambavt-640x360.jpg",
+      "publishedAt": "2026-12-16T07:31:45Z",
+      "scheduledStart": "2026-12-16T07:31:45Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCXMibpcGXXxfwiz_lIqcB3A",
+          "name": "TheDamba",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:20.560Z",
+      "updatedAt": "2026-12-16T07:56:20.560Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316481448298",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kaineko1_1",
+      "type": "live",
+      "channelId": "UCIOkRnDpAt7Kr5d7h0ut50A",
+      "channelName": "kaineko11",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Day 4 of limit testing my PC with FFXIV (PC might still crash /pray that it doesn't)",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaineko1_1-640x360.jpg",
+      "publishedAt": "2026-12-16T05:32:53Z",
+      "scheduledStart": "2026-12-16T05:32:53Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCIOkRnDpAt7Kr5d7h0ut50A",
+          "name": "kaineko11",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "IV PC might still crash",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:20.560Z",
+      "updatedAt": "2026-12-16T07:56:20.560Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "vZn5jKhPBCA",
       "platform": "youtube",
       "type": "live",
@@ -211,9 +358,9 @@
       "publishedAt": "2026-12-11T00:39:14Z",
       "scheduledStart": "2026-12-11T00:39:14Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-16T07:56:16.767Z",
+      "duration": 458222,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +380,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:52.353Z",
-      "updatedAt": "2026-12-11T01:09:52.353Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4255,7 +4402,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-02T05:53:02.442Z",
-      "updatedAt": "2026-11-27T04:48:42.823Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4302,54 +4449,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "LDQHAxYmTUE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
-      "channelName": "Green TH นายเขียว",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "[🔴LIVE] ไง!! โจเอลลลลลลล!!!!!!!! | Roblox",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
-          "name": "Green TH นายเขียว",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-11T01:09:29.530Z",
-      "updatedAt": "2026-12-11T01:09:29.530Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

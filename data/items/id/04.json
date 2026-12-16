@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "1fiEgV0zY28",
@@ -285,6 +285,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "1hsF2UOlMeM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCiABU4LcExi-OvwEbFr4uxw",
+      "channelName": "Aki Prabawa",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[LIVE] [INDO/Jawa] Bapak bapak turbo Dota 2 [ Mediashare ON ]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-16T07:55:27.400Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-16T07:55:27.400Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCiABU4LcExi-OvwEbFr4uxw",
+          "name": "Aki Prabawa",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.236Z",
+      "updatedAt": "2026-12-16T07:55:27.400Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316432651752",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nanri_",
+      "type": "live",
+      "channelId": "UCIGH9-IiAXmeLz1MQtSHP4g",
+      "channelName": "Nanri",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🛸🔧 work again.... | !lurk !comms !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nanri_-640x360.jpg",
+      "publishedAt": "2026-12-16T06:55:15Z",
+      "scheduledStart": "2026-12-16T06:55:15Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCIGH9-IiAXmeLz1MQtSHP4g",
+          "name": "Nanri",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 27,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:56:16.767Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316459114346",
       "platform": "twitch",
       "url": "https://twitch.tv/sorrowakoji",
@@ -305,9 +399,9 @@
       "publishedAt": "2026-12-11T00:15:17Z",
       "scheduledStart": "2026-12-11T00:15:17Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-16T07:56:15.629Z",
+      "duration": 459658,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -327,7 +421,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-11T01:09:29.237Z",
-      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1458,53 +1552,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "1hsF2UOlMeM",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCiABU4LcExi-OvwEbFr4uxw",
-      "channelName": "Aki Prabawa",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "[LIVE] [INDO/Jawa] Bapak bapak turbo Dota 2 [ Mediashare ON ]",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCiABU4LcExi-OvwEbFr4uxw",
-          "name": "Aki Prabawa",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-01T16:29:39.236Z",
-      "updatedAt": "2026-12-11T01:09:34.822Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "beGVzsQhHQ0",
       "platform": "youtube",
       "type": "live",
@@ -1548,6 +1595,53 @@
       "source": "api",
       "addedAt": "2026-11-29T11:32:58.066Z",
       "updatedAt": "2026-11-29T11:32:58.066Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kBTiZmX_Q3o",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCWGAk7gfdedjqQe3GCbObiw",
+      "channelName": "Kira Hyuu Famisa 〖 HIBIKASEKAI 】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vsinger",
+      "title": "MOBILE LEGENDS - Akhirnya Push Lagi (50) #vtuber #mobilelegends",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "MOBILE LEGENDS",
+      "originalArtist": "Akhirnya Push Lagi (50) #vtuber #mobilelegends",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCWGAk7gfdedjqQe3GCbObiw",
+          "name": "Kira Hyuu Famisa 〖 HIBIKASEKAI 】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-16T07:55:52.028Z",
+      "updatedAt": "2026-12-16T07:55:52.028Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1641,7 +1735,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:20.212Z",
-      "updatedAt": "2026-12-11T01:09:52.353Z",
+      "updatedAt": "2026-12-16T07:56:16.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

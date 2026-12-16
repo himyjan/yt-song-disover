@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-16T08:22:52.812Z",
   "items": [
     {
       "id": "g79m9n_maaw",
@@ -401,7 +401,7 @@
       "isMember": null,
       "actualEnd": "2026-12-06T00:48:09.696Z",
       "duration": 0,
-      "status": "upcoming",
+      "status": "past",
       "category": "premiere",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +421,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:34.395Z",
-      "updatedAt": "2026-12-11T01:09:51.226Z",
+      "updatedAt": "2026-12-16T07:55:52.028Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1406,7 +1406,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-16T07:56:15.629Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
