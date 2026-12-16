@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:11:56.714Z",
+  "generatedAt": "2026-12-16T17:30:07.779Z",
   "region": "sea",
   "count": 3418,
   "tokens": [
@@ -3091,6 +3091,7 @@
     "mumumoomoo",
     "munia",
     "muning",
+    "munnie",
     "murasaki",
     "murasako",
     "murkiel",
@@ -5231,6 +5232,7 @@
     "yumekawa",
     "yumematty",
     "yumeto",
+    "yumetsuki",
     "yumiiko",
     "yumire",
     "yun",
@@ -21001,6 +21003,9 @@
       1092
     ],
     [
+      1760
+    ],
+    [
       347,
       2029
     ],
@@ -31154,6 +31159,9 @@
       2511
     ],
     [
+      1760
+    ],
+    [
       90
     ],
     [
@@ -36799,6 +36807,7 @@
     8.137103389639302,
     8.137103389639302,
     8.137103389639302,
+    8.137103389639302,
     7.444248649496705,
     8.137103389639302,
     8.137103389639302,
@@ -38939,6 +38948,7 @@
     8.137103389639302,
     8.137103389639302,
     7.039075896309495,
+    8.137103389639302,
     8.137103389639302,
     8.137103389639302,
     8.137103389639302,
@@ -50778,7 +50788,7 @@
       "ts": 1797381926146,
       "cn": "狐井アキラ",
       "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/7edc998b-5a64-4818-af29-5186b6c5f087-profile_image-300x300.png",
-      "sb": 41638
+      "sb": 41660
     },
     {
       "k": "c",
@@ -51938,11 +51948,11 @@
     {
       "k": "c",
       "id": "UCR6K-l_L8EGs6RHxmHacF1Q",
-      "n": "Trixrow Gaming",
+      "n": "Trixrow",
       "g": "virtual",
       "r": "sea",
       "ts": 1793182624112,
-      "cn": "Trixrow Gaming",
+      "cn": "Trixrow",
       "th": "https://yt3.googleusercontent.com/KNKcJA4xS_ZvjWBuliZUlhfto7C8TQTAcgHKrcEOGEXVn32sJBpFxAtpdKOjvI6zhn4EUmFsv3M=s900-c-k-c0x00ffffff-no-rj",
       "sb": 49
     },
@@ -59011,11 +59021,11 @@
     {
       "k": "c",
       "id": "UCu-SQ6GvilYzdM7duGg8daw",
-      "n": "Moonie",
+      "n": "Yumetsuki Munnie",
       "g": "virtual",
       "r": "sea",
       "ts": 1793127773611,
-      "cn": "Moonie",
+      "cn": "Yumetsuki Munnie",
       "th": "https://yt3.googleusercontent.com/O6Q7O7hmdPILaC1Tr8cCx190pB35GIgUHemXmFAkd9J2hksik0sjndV-L4bfGBVHWqBLRu9z=s900-c-k-c0x00ffffff-no-rj",
       "sb": 40
     },
