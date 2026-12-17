@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:30:07.779Z",
+  "generatedAt": "2026-12-17T13:17:02.364Z",
   "region": "sea",
   "count": 3418,
   "tokens": [
@@ -1088,6 +1088,7 @@
     "dacapo",
     "dad",
     "daddy",
+    "daddymiketv",
     "daemoncross",
     "daichi",
     "dailies",
@@ -2016,6 +2017,7 @@
     "host",
     "hosting",
     "hot",
+    "hotto",
     "hottomaya",
     "hound",
     "hours",
@@ -2207,6 +2209,7 @@
     "jisooman",
     "jiyu",
     "jjibble",
+    "jmu",
     "jobs",
     "john",
     "join",
@@ -9741,6 +9744,7 @@
       931,
       932,
       940,
+      942,
       943,
       953,
       954,
@@ -11628,6 +11632,9 @@
     ],
     [
       925
+    ],
+    [
+      372
     ],
     [
       1515
@@ -16291,6 +16298,9 @@
       942
     ],
     [
+      942
+    ],
+    [
       1849
     ],
     [
@@ -17233,6 +17243,9 @@
     ],
     [
       2882
+    ],
+    [
+      959
     ],
     [
       2289,
@@ -19921,6 +19934,7 @@
       2953
     ],
     [
+      942,
       1166
     ],
     [
@@ -34529,7 +34543,7 @@
     8.137103389639302,
     8.137103389639302,
     8.137103389639302,
-    1.5214932109321904,
+    1.5206752881853118,
     8.137103389639302,
     8.137103389639302,
     8.137103389639302,
@@ -34803,6 +34817,7 @@
     6.192946601641013,
     8.137103389639302,
     7.444248649496705,
+    8.137103389639302,
     8.137103389639302,
     8.137103389639302,
     7.039075896309495,
@@ -35734,6 +35749,7 @@
     7.444248649496705,
     8.137103389639302,
     8.137103389639302,
+    8.137103389639302,
     7.039075896309495,
     7.444248649496705,
     8.137103389639302,
@@ -35921,6 +35937,7 @@
     8.137103389639302,
     8.137103389639302,
     7.444248649496705,
+    8.137103389639302,
     8.137103389639302,
     8.137103389639302,
     6.751686093332248,
@@ -36544,7 +36561,7 @@
     8.137103389639302,
     8.137103389639302,
     5.94221594453839,
-    8.137103389639302,
+    7.444248649496705,
     6.05970713720423,
     8.137103389639302,
     7.444248649496705,
@@ -43753,11 +43770,11 @@
     {
       "k": "c",
       "id": "UC_-1j1R-_f2eDuLpj8FDXWw",
-      "n": "TotoyM Gaming TV",
+      "n": "DaddyMikeTv",
       "g": "virtual",
       "r": "sea",
       "ts": 1793119851936,
-      "cn": "TotoyM Gaming TV",
+      "cn": "DaddyMikeTv",
       "th": "https://yt3.googleusercontent.com/uo8XGIF-pID0PzJSXqDf0wqCwfzHEhvrEjfuvlmI6NMNB9HDNDNgZn6xnm0xRb5jBKPSwJzq1A=s900-c-k-c0x00ffffff-no-rj",
       "sb": 39
     },
@@ -46388,7 +46405,7 @@
       "ts": 1794852915457,
       "cn": "Tori",
       "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/6338f012-58e7-405b-8bcc-bb10acd7e65f-profile_image-300x300.png",
-      "sb": 4722
+      "sb": 4734
     },
     {
       "k": "c",
@@ -50023,11 +50040,11 @@
     {
       "k": "c",
       "id": "UClHAmzOCBWpIxaeLoB1C3WQ",
-      "n": "HottoMaya",
+      "n": "Hotto & Maya ch.",
       "g": "virtual",
       "r": "sea",
       "ts": 1793754586588,
-      "cn": "HottoMaya",
+      "cn": "Hotto & Maya ch.",
       "th": "https://yt3.googleusercontent.com/tgU5C_j1Amls54xMXRQGxDsJZTntVFMbaEHurZBaSvMmVyElya4vOVk6OYlsz-GlCelyv2_kOg=s900-c-k-c0x00ffffff-no-rj",
       "sb": 1160
     },
@@ -50210,11 +50227,11 @@
     {
       "k": "c",
       "id": "UCorm8aU2AGKUHfcgENBtNpA",
-      "n": "Mumumoomoo",
+      "n": "Jmu-เจ้มู",
       "g": "virtual",
       "r": "sea",
       "ts": 1793166864402,
-      "cn": "Mumumoomoo",
+      "cn": "Jmu-เจ้มู",
       "th": "https://yt3.googleusercontent.com/Ff6Sw_bHMfaty1Gg9FiobfhVPV1JSVKAl3tfY7SLm2f5dldbVW6NaSUoIc3zJBD4PO6-SduxAFw=s900-c-k-c0x00ffffff-no-rj",
       "sb": 4580
     },

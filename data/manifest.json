@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T10:07:48.575Z",
+  "generatedAt": "2026-12-17T13:16:53.302Z",
   "counts": {
     "channels": 75923,
     "channelsVirtual": 75885,
     "channelsReal": 38,
-    "channelsSinging": 13062,
+    "channelsSinging": 13065,
     "items": 44213,
     "itemsLive": 968,
     "itemsUpcoming": 953,
@@ -20,7 +20,7 @@
       "code": "jp",
       "label": "Japan",
       "badge": "🇯🇵",
-      "channels": 12018,
+      "channels": 12016,
       "items": 25490
     },
     {
@@ -55,7 +55,7 @@
       "code": "en",
       "label": "English",
       "badge": "🌐",
-      "channels": 39170,
+      "channels": 39171,
       "items": 35397
     },
     {
@@ -83,7 +83,7 @@
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
-      "channels": 6671,
+      "channels": 6672,
       "items": 15405
     }
   ],

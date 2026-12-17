@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T10:08:01.236Z",
+  "generatedAt": "2026-12-17T13:17:02.364Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 8281,
-      "bytes": 4690634
+      "entries": 8280,
+      "bytes": 4660797
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 8281,
-      "bytes": 6847782
+      "entries": 8280,
+      "bytes": 6816120
     },
     {
       "code": "jp",
@@ -24,13 +24,13 @@
       "code": "cn",
       "shard": 0,
       "entries": 8863,
-      "bytes": 4167946
+      "bytes": 4168199
     },
     {
       "code": "tw",
       "shard": 0,
       "entries": 7202,
-      "bytes": 5461524
+      "bytes": 5461655
     },
     {
       "code": "hk",
@@ -42,7 +42,7 @@
       "code": "kr",
       "shard": 0,
       "entries": 552,
-      "bytes": 352061
+      "bytes": 352062
     },
     {
       "code": "en",
@@ -54,31 +54,31 @@
       "code": "en",
       "shard": 1,
       "entries": 11405,
-      "bytes": 4956604
+      "bytes": 4956722
     },
     {
       "code": "en",
       "shard": 2,
       "entries": 11405,
-      "bytes": 4966166
+      "bytes": 4966170
     },
     {
       "code": "en",
       "shard": 3,
       "entries": 11405,
-      "bytes": 7022959
+      "bytes": 7022812
     },
     {
       "code": "en",
       "shard": 4,
-      "entries": 11401,
-      "bytes": 8365531
+      "entries": 11402,
+      "bytes": 8366162
     },
     {
       "code": "id",
       "shard": 0,
       "entries": 1663,
-      "bytes": 967257
+      "bytes": 967329
     },
     {
       "code": "my",
@@ -90,19 +90,19 @@
       "code": "sea",
       "shard": 0,
       "entries": 3418,
-      "bytes": 1940322
+      "bytes": 1940547
     },
     {
       "code": "unknown",
       "shard": 0,
       "entries": 7210,
-      "bytes": 3360200
+      "bytes": 3359966
     },
     {
       "code": "unknown",
       "shard": 1,
-      "entries": 7209,
-      "bytes": 5388939
+      "entries": 7210,
+      "bytes": 5379642
     }
   ],
   "total": 120136
