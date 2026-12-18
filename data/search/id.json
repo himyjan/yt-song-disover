@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:32:17.902Z",
+  "generatedAt": "2026-12-18T22:13:06.744Z",
   "region": "id",
   "count": 1663,
   "tokens": [
@@ -3010,6 +3010,7 @@
     "sept",
     "september",
     "sepths",
+    "seraphina",
     "serba",
     "serbi",
     "serein",
@@ -3317,6 +3318,7 @@
     "thornes",
     "though",
     "thousand",
+    "throne",
     "thunder",
     "tiba-tiba",
     "tidak",
@@ -16189,6 +16191,9 @@
       1648
     ],
     [
+      670
+    ],
+    [
       1428
     ],
     [
@@ -17397,6 +17402,9 @@
     [
       352,
       1238
+    ],
+    [
+      670
     ],
     [
       1484
@@ -22960,6 +22968,7 @@
     7.416979621381154,
     7.416979621381154,
     7.416979621381154,
+    7.416979621381154,
     5.341735986915558,
     7.416979621381154,
     7.416979621381154,
@@ -23248,6 +23257,7 @@
     6.3195685340586785,
     6.724433221854599,
     6.724433221854599,
+    7.416979621381154,
     7.416979621381154,
     6.724433221854599,
     6.3195685340586785,
@@ -29752,7 +29762,7 @@
       "n": "水宫枢",
       "g": "virtual",
       "r": "id",
-      "ts": 1797571113368,
+      "ts": 1797631104584,
       "cn": "水宫枢",
       "th": null,
       "sb": null
@@ -31267,11 +31277,11 @@
     {
       "k": "c",
       "id": "UCozZvNFD8mjBB2BBL4GCZWA",
-      "n": "Esther Van Helsing 【Mejikuhibiniu】",
+      "n": "Seraphina Throne",
       "g": "virtual",
       "r": "id",
       "ts": 1793115727146,
-      "cn": "Esther Van Helsing 【Mejikuhibiniu】",
+      "cn": "Seraphina Throne",
       "th": "https://yt3.googleusercontent.com/zpu8R0NDNo68iiFiC_op7gGgWX_bKnvQmy00Yu8S9kFA2pf2EYpTyMu7BGMJ5Brt_WqrNCLI5Q=s900-c-k-c0x00ffffff-no-rj",
       "sb": 1
     },
