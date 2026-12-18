@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:17:02.364Z",
+  "generatedAt": "2026-12-18T05:32:17.902Z",
   "region": "en",
   "count": 11405,
   "tokens": [
@@ -12350,6 +12350,7 @@
     "nemimi",
     "nemisis",
     "nemo",
+    "nemonomicon",
     "nemuidesu",
     "nemuri",
     "nemusetsu",
@@ -87147,6 +87148,9 @@
       1460
     ],
     [
+      4576
+    ],
+    [
       3199
     ],
     [
@@ -148834,6 +148838,7 @@
     9.341894811716484,
     9.341894811716484,
     9.341894811716484,
+    9.341894811716484,
     8.648835300467953,
     8.648835300467953,
     9.341894811716484,
@@ -160328,7 +160333,7 @@
       "ts": 1793720761959,
       "cn": "SaniKink",
       "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/e3f89e3f-054f-4179-99e9-17c5494a803a-profile_image-300x300.png",
-      "sb": 4861
+      "sb": 4930
     },
     {
       "k": "c",
@@ -175461,10 +175466,10 @@
       "n": "NekumaVT",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512402306,
+      "ts": 1797571091119,
       "cn": "NekumaVT",
       "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a74fdfa-20dc-43aa-9b44-64847435c700-profile_image-300x300.png",
-      "sb": 207264
+      "sb": 4185
     },
     {
       "k": "c",
@@ -190190,7 +190195,7 @@
       "n": "Figaro",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512407754,
+      "ts": 1797571068238,
       "cn": "Figaro",
       "th": "https://yt3.googleusercontent.com/Q6Zl7mClh7kxFH0SjE12z0WIZxTAy_xhNFIMZgM8fKyyF39mIQs90pNUNgvhWuFKgsTnqO5iPkQ=s900-c-k-c0x00ffffff-no-rj",
       "sb": null
@@ -196152,7 +196157,7 @@
       "n": "Petra Gurin【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512430493,
+      "ts": 1797571123733,
       "cn": "Petra Gurin【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/CmjALbJAoRNLxzKeFfTguncybte4R5GXG7Nj_QPi7aGsEHvxSCBePEbSbyT_cpLDvLr153Gt=s900-c-k-c0x00ffffff-no-rj",
       "sb": null
@@ -208340,7 +208345,7 @@
       "n": "Selen Tatsuki 【NIJISANJI EN】",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512410149,
+      "ts": 1797571107276,
       "cn": "Selen Tatsuki 【NIJISANJI EN】",
       "th": "https://yt3.googleusercontent.com/8UbZ3BY2YnMbu8iNjJXggwbF9gOrM_uANbEJ28_XyxX8z9ZbhBVvsG0Rr93aP5-pExBCL6DmgA=s900-c-k-c0x00ffffff-no-rj",
       "sb": null
@@ -208535,11 +208540,11 @@
     {
       "k": "c",
       "id": "UCvds3GiFdq7Pfr4RDHJ3n2A",
-      "n": "NoodleNara",
+      "n": "Nemonomicon",
       "g": "virtual",
       "r": "en",
       "ts": 1793126480518,
-      "cn": "NoodleNara",
+      "cn": "Nemonomicon",
       "th": "https://yt3.googleusercontent.com/6nh7AnuXu5kSFukF_UfwlqMmrwwvGgDOJrpNcjWo-XGYWPQVqjhlli9BySXUydfIbYNOIwtJsg=s900-c-k-c0x00ffffff-no-rj",
       "sb": 6
     },
@@ -212520,7 +212525,7 @@
       "n": "温瑟藤",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512426935,
+      "ts": 1797571097719,
       "cn": "温瑟藤",
       "th": null,
       "sb": null
@@ -212531,7 +212536,7 @@
       "n": "Afutech",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512410149,
+      "ts": 1797571107276,
       "cn": "Afutech",
       "th": null,
       "sb": null
@@ -212542,10 +212547,10 @@
       "n": "Rae Severin",
       "g": "virtual",
       "r": "en",
-      "ts": 1797512380056,
+      "ts": 1797571085443,
       "cn": "Rae Severin",
-      "th": "https://i2.hdslb.com/bfs/face/854c19fc530a6d47c0447ba47379c9c79ed2ec75.jpg",
-      "sb": 253
+      "th": "https://static-cdn.jtvnw.net/jtv_user_pictures/17057f4a-eac5-4e34-9135-e93088051773-profile_image-300x300.png",
+      "sb": null
     },
     {
       "k": "c",
