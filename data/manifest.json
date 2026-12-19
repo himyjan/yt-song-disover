@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T09:04:01.861Z",
+  "generatedAt": "2026-12-19T17:23:16.346Z",
   "counts": {
-    "channels": 75944,
-    "channelsVirtual": 75906,
+    "channels": 75930,
+    "channelsVirtual": 75892,
     "channelsReal": 38,
-    "channelsSinging": 13076,
+    "channelsSinging": 13074,
     "items": 44213,
     "itemsLive": 968,
     "itemsUpcoming": 953,
@@ -34,7 +34,7 @@
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
-      "channels": 4389,
+      "channels": 4375,
       "items": 5630
     },
     {
