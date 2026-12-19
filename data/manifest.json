@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:12:58.170Z",
+  "generatedAt": "2026-12-19T05:22:32.378Z",
   "counts": {
-    "channels": 75924,
-    "channelsVirtual": 75886,
+    "channels": 75926,
+    "channelsVirtual": 75888,
     "channelsReal": 38,
-    "channelsSinging": 13064,
+    "channelsSinging": 13069,
     "items": 44213,
     "itemsLive": 968,
     "itemsUpcoming": 953,
@@ -20,7 +20,7 @@
       "code": "jp",
       "label": "Japan",
       "badge": "🇯🇵",
-      "channels": 12016,
+      "channels": 12018,
       "items": 25490
     },
     {
