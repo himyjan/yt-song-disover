@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:22:32.378Z",
-  "total": 75926,
+  "generatedAt": "2026-12-19T09:04:01.861Z",
+  "total": 75944,
   "regions": [
     {
       "code": "jp",
@@ -80,9 +80,9 @@
     },
     {
       "code": "tw",
-      "channels": 4371,
+      "channels": 4389,
       "virtual": {
-        "channels": 4371,
+        "channels": 4389,
         "buckets": [
           "00",
           "01",

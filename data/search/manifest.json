@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:55:13.046Z",
+  "generatedAt": "2026-12-19T09:04:06.830Z",
   "regions": [
     {
       "code": "jp",
@@ -29,8 +29,8 @@
     {
       "code": "tw",
       "shard": 0,
-      "entries": 7202,
-      "bytes": 5461623
+      "entries": 7220,
+      "bytes": 5472023
     },
     {
       "code": "hk",
@@ -105,5 +105,5 @@
       "bytes": 5379642
     }
   ],
-  "total": 120139
+  "total": 120157
 }
